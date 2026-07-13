@@ -1,580 +1,392 @@
 <!DOCTYPE html>
-<html>
-	<head>
-		<link href="images/favicon.ico" rel="icon" type="image/x-icon" />
-		<link rel="stylesheet" href="css/index.css" />
-		<link rel="stylesheet" href="css/nav.css" />
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Christian Camilo Urcuqui Lopez: CyberAI researcher and AI security data scientist working on adversarial machine learning, LLM threat modelling, agentic AI security, responsible AI, and threat detection."
+  />
+  <title>Christian Camilo Urcuqui Lopez | CyberAI Researcher</title>
+  <link href="images/favicon.ico" rel="icon" type="image/x-icon" />
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+<body>
+  <canvas id="matrix" aria-hidden="true"></canvas>
 
-		<title>
-			Christian Urcuqui
-		</title>
-	<body style="background-color: black;  zoom: 90%;">
-		<div id="title_menu">
-				<label id="lbl_welcome"> Welcome to my webpage </label>
-		</div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Christian Urcuqui home">
+      <span class="brand-mark">CU</span>
+      <span>urcuqui@cyberspace:~$</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#profile">Profile</a>
+      <a href="#ops">Ops</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#recommendations">Signals</a>
+      <a href="#contact">Links</a>
+    </nav>
+  </header>
 
+  <main id="top">
+    <section class="hero section-grid" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">cyberai researcher / ai security / adversarial ml</p>
+        <h1 id="hero-title">Christian Camilo Urcuqui Lopez</h1>
+        <p class="hero-lede">
+          I build secure AI and data-driven cybersecurity systems across threat
+          detection, adversarial machine learning, LLM threat modelling,
+          agentic AI security, responsible AI, and ethical hacking.
+        </p>
+        <div class="command-panel" aria-label="Interactive command console">
+          <div class="terminal-bar">
+            <span></span><span></span><span></span>
+          </div>
+          <pre id="terminal-output">booting profile...</pre>
+          <div class="terminal-actions">
+            <button class="command-button is-active" data-command="whoami">whoami</button>
+            <button class="command-button" data-command="stack">stack</button>
+            <button class="command-button" data-command="impact">impact</button>
+          </div>
+        </div>
+      </div>
 
-		<!--<div id="content" style="background-color:transparent">			-->
-			<table id="table_img_text" cellspacing="0" cellpadding="0" style="height:100%;">
-				<tr>
-						<td style="width: 5%; background-color: floralwhite; */">
-								<img id="img_kuky" src="images/2390479.jpg" >
-						</td>
-						<td style=" zoom: 95%; top:5%; width:38%;left:2%; background-color: floralwhite; */">
-							<label id="about_title" style="left: 10%; top: 35px;">whoami</label>
-								<p id="about_content" style="top: 40px;">
-																					   <br>
-									As a security data scientist, hacker, researcher, and assistant professor, Christian Camilo Urcuqui López has been working in cybersecurity, data science, and e-health. He has worked for the software industry and his experiences include different projects from public and private institutions participating as a software engineer, researcher, director of IT, and nowadays as a data scientist. He is interested in malware (anomaly) detection, adversarial techniques, secure learning, privacy, threat hunting, responsible AI, and ethical hacking. He is the author of the book "Ciberseguridad: un enfoque desde la ciencia de datos", published by Editorial ICESI in 2018.
+      <aside class="identity-panel" aria-label="Identity summary">
+        <div class="portrait-frame">
+          <img src="images/christian-urcuqui-public.jpg" alt="Christian Camilo Urcuqui Lopez" />
+        </div>
+        <div class="signal-list">
+          <span>CyberAI Researcher</span>
+          <span>ORCID: 0000-0002-4627-1477</span>
+          <span>11+ years building AI, security, and data systems</span>
+        </div>
+      </aside>
+    </section>
 
-								</p>
+    <section id="profile" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">profile</p>
+        <h2>Cybersecurity through data science</h2>
+      </div>
+      <div class="profile-grid">
+        <article class="glass-panel">
+          <h3>Mission</h3>
+          <p>
+            CyberAI researcher and security data scientist working at the
+            intersection of artificial intelligence and cybersecurity. Focused on
+            identifying vulnerabilities, attack surfaces, and resilient defenses
+            for modern AI architectures.
+          </p>
+        </article>
+        <article class="glass-panel">
+          <h3>Research Interests</h3>
+          <div class="tag-cloud">
+            <span>Threat detection</span>
+            <span>AI security</span>
+            <span>Adversarial ML</span>
+            <span>LLM threat modelling</span>
+            <span>Agentic AI systems</span>
+            <span>Influence operations</span>
+            <span>Multi-agent MCP</span>
+            <span>Secure learning</span>
+            <span>Responsible AI</span>
+          </div>
+        </article>
+        <article class="glass-panel">
+          <h3>Books</h3>
+          <ul class="clean-list">
+            <li>Cybersecurity: An Approach Based on Data Science</li>
+            <li>Cybersecurity: Data Holds the Answer</li>
+            <li>Cybersecurity: Data, the Seeds of Chaos</li>
+          </ul>
+        </article>
+      </div>
+      <div class="profile-grid profile-grid-wide">
+        <article class="glass-panel">
+          <h3>Congresses</h3>
+          <div class="tag-cloud">
+            <span>DEF CON</span>
+            <span>Ekoparty</span>
+            <span>DragonJARCON</span>
+            <span>BSides</span>
+            <span>PyCon Colombia</span>
+            <span>InfoSec Jupyterthon</span>
+            <span>Red Team Space</span>
+            <span>Code Your Future</span>
+          </div>
+        </article>
+        <article class="glass-panel">
+          <h3>Awards</h3>
+          <ul class="clean-list">
+            <li>Best Talk - AI Resilience Hub, Ekoparty 2025</li>
+            <li>Speaker and trainer in 40+ workshops and conferences worldwide</li>
+            <li>GitHub achievements: Arctic Code Vault Contributor, Pull Shark, Starstruck, YOLO</li>
+            <li>Six consecutive TryHackMe Advent of Cyber challenges completed, 2020-2025</li>
+          </ul>
+        </article>
+      </div>
+    </section>
 
-								</br>
-								</br>
-								</br>
-								</br>
-								</br>
-								<table cellspacing="0" style="width: 100%; position: relative;">
-									<tr>
-										<td>
-											<a href="https://github.com/urcuqui" >
-											<img  src="images/GitHub-Mark-32px.png" >
-											</a>
-										</td>
-										<td style="width: 5%">
-											<a href="https://www.researchgate.net/profile/Christian_Urcuqui" >
-											<img style="width: 100%;"  src="images/RG_logo_green.png" >
-											</a>
-										</td>
-										<td>
-											<a href="https://co.linkedin.com/in/christianurcuqui" >
-											<img style=""  src="images/In-2C-41px-R.png" >
-											</a>
-										</td>
-										<td>
-											<a href="http://scienti.colciencias.gov.co:8081/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001476735" >
-											CvLAC
-											</a>
-										</td>
-										<td>
-											<p><a href="http://orcid.org"><img alt="ORCID logo" src="http://orcid.org/sites/default/files/images/orcid_16x16.png" width="16" height="16" /></a> <a href="http://orcid.org/0000-0002-4627-1477">http://orcid.org/0000-0002-4627-1477</a></p>
-										</td>
-										<td>
-										<script src="https://tryhackme.com/badge/180522"></script>
-										</td>
-									</tr>
-									
-								</table>
-						</td>
-						<td style="width: 50%; height:100%; background-color: cadetblue;">
-							<div style="overflow:auto; height: inherit;">
-							<label id="about_title" style="top: 35px">Professional experience</label>
-								
-									<br>
-									<br>
-									<br>
-									<ul style="font-family: sans-serif; width: 80%">										
-										<li>
-	 										Data Scientist - Globant, Jun 2021 - Today
-	 									</li>
-										<br>
-										<li>
-	 										Teacher - ICESI University Icesi, Jul 2015 - Today
-	 									</li>
-	 									<br>	 									
-										<li>
-	 										Director of IT - Quantil, August 2020 - Jun 2021
-	 									</li>
-	 									<br>
-										<li>
-	 										Senior Researcher - Quantil, Feb 2020 - August 2020
-	 									</li>
-	 									<br>
-										<li>
-	 										Cybersecurity Data Scientist - LUMU Tecnologies, August 2019 - Feb 2020
-	 									</li>
-	 									<br>
-										<li>Research and Development Leader - ICESI University, Jan 2016 - Sept 2019
-	 									</li>
-	 									<br>	 									
-										<li>Assistant Researcher - ICESI University, Jan 2014 - Jan 2016
-	 									</li>
-	 									<br>
-	 									<li>
-	 										System Enginner Junior - Cafeto Software, Sept 2013 - Jan 2014
-	 									</li>
-	 									<br>
-	 									<li>
-	 										Software Developer Junior - Helppeople Software, Dec 1012 - Jun 2013
-	 									</li>
-	 									<br>
-	 									<li>
-	 										Academic Monitor, Researcher - ICESI University, Jul 2012 - Jul 2012
-	 									</li>
-	 									<br>
-	 									<li>
-	 										Academic Monitor, Desing in videogames - ICESI University, Jan 2011 - Jun 2011
-	 									</li>
-									</ul>
+    <section id="ops" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">experience</p>
+        <h2>Operational timeline</h2>
+      </div>
+      <div class="timeline" aria-label="Professional experience timeline">
+        <button class="timeline-item is-open" type="button">
+          <span class="time">2026 - present</span>
+          <strong>Senior Data Scientist · TryHackMe</strong>
+          <small>AI security content and solutions, agent pentesting, threat modelling, and practical training for cybersecurity learners.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">2026 - present</span>
+          <strong>Content Engineer · TryHackMe</strong>
+          <small>Hands-on AI security learning material, prompt injection labs, and security education workflows.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">2025 - 2026</span>
+          <strong>Security Data Scientist · Alethea</strong>
+          <small>MCP-driven AI agent systems for detecting and analyzing online narratives, actors, and influence operations at scale.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">2025 - 2026</span>
+          <strong>AI Security / Cybersecurity · Cisco</strong>
+          <small>AI security, cybersecurity content, and applied security collaboration connected to modern enterprise security topics.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">2021 - 2025</span>
+          <strong>Data Scientist · Globant</strong>
+          <small>Recommendation systems, sales models, product insights, AI engines, and generative AI solutions for global clients.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">2015 - present</span>
+          <strong>Teacher · Universidad Icesi</strong>
+          <small>AI, cybersecurity, engineering, and research formation.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">current focus</span>
+          <strong>CyberAI · AI security and adversarial ML</strong>
+          <small>LLM robustness, agentic AI threat modelling, secure AI deployment, and red teaming workflows.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">2020 - 2021</span>
+          <strong>Director of IT / Senior Researcher · Quantil</strong>
+          <small>Technology leadership and research execution.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">2020</span>
+          <strong>Senior Researcher · Quantil</strong>
+          <small>Applied research, analytics, and technical strategy before moving into IT leadership.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">2019 - 2020</span>
+          <strong>Cybersecurity Data Scientist · Lumu Technologies</strong>
+          <small>Threat detection and security analytics.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">2016 - 2019</span>
+          <strong>Research and Development Leader · Universidad Icesi</strong>
+          <small>Security, data science, healthcare, and software projects.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">2014 - 2016</span>
+          <strong>Assistant Researcher · Universidad Icesi</strong>
+          <small>Android malware analysis, web security, healthcare apps, and applied software research.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">2013 - 2014</span>
+          <strong>Systems Engineer Junior · Cafeto Software</strong>
+          <small>Software engineering and delivery in industry projects.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">2012 - 2013</span>
+          <strong>Junior Software Developer · Helppeople Software</strong>
+          <small>Service-management software development and enterprise workflows.</small>
+        </button>
+        <button class="timeline-item" type="button">
+          <span class="time">2011 - 2012</span>
+          <strong>Academic Monitor · Universidad Icesi</strong>
+          <small>Early academic support in research and video game design.</small>
+        </button>
+      </div>
+    </section>
 
-								</div>
-						</td>
+    <section id="research" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">research</p>
+        <h2>Selected publications</h2>
+      </div>
+      <div class="filters" aria-label="Publication filters">
+        <button class="filter-button is-active" data-filter="all">All</button>
+        <button class="filter-button" data-filter="malware">Malware</button>
+        <button class="filter-button" data-filter="web">Web security</button>
+        <button class="filter-button" data-filter="health">Health</button>
+      </div>
+      <div class="publication-grid">
+        <article class="publication-card" data-topic="malware">
+          <span>2016 · IEEE COLCOM</span>
+          <h3>Machine learning classifiers for Android malware analysis</h3>
+          <a href="https://doi.org/10.1109/ColComCon.2016.7516385">DOI</a>
+        </article>
+        <article class="publication-card" data-topic="malware">
+          <span>2016 · Sistemas & Telematica</span>
+          <h3>Framework for malware analysis in Android</h3>
+          <a href="https://doi.org/10.18046/syt.v14i37.2241">DOI</a>
+        </article>
+        <article class="publication-card" data-topic="malware">
+          <span>2015 · Sistemas y Telematica</span>
+          <h3>SafeCandy: System for security, analysis and validation in Android</h3>
+          <a href="https://doi.org/10.18046/syt.v13i35.2154">DOI</a>
+        </article>
+        <article class="publication-card" data-topic="web">
+          <span>2017 · Sistemas & Telematica</span>
+          <h3>Security control for website defacement</h3>
+          <a href="http://dx.doi.org/10.18046/syt.v15i41.2442">DOI</a>
+        </article>
+        <article class="publication-card" data-topic="web">
+          <span>2017 · CEUR Workshop Proceedings</span>
+          <h3>Machine Learning Classifiers to Detect Malicious Websites</h3>
+          <a href="http://ceur-ws.org/Vol-1950/paper4.pdf">Paper</a>
+        </article>
+        <article class="publication-card" data-topic="health">
+          <span>2012 · Thesis</span>
+          <h3>Mobile support system for evaluation and monitoring of Parkinson patients</h3>
+          <a href="https://orcid.org/0000-0002-4627-1477">ORCID</a>
+        </article>
+      </div>
+    </section>
 
-				</tr>
-			</table>
-			<table id="table_art_proi">
-				<tr style="height:100%;">
-						<td style="width: 50%; height:100%; ">
-							<div style="overflow:auto; height: inherit;">
-								<div style="background-color: #74EDED; height: inherit;">
-									<br>
-									<label id="about_title" style="left: 30%;">Publications</label>
-									<br>
-									<br>
-									<ul style="font-family: sans-serif; width: 80%">
-										<li> Navarro, A., Sebastian, L., Urcuqui, C., Fuentes, M., & Gomez, J. (2014, June). Analisis y caracterizacion de frameworks para deteccion de aplicaciones maliciosas en android. In XIV Jornada Internacional de Seguridad Informatica ACIS 2014.
-	 									</li>
-	 									<br>
-	 									<li>
-	 										Londono, S., Urcuqui, C., Amaya, M. F., Gomez, J., & Cadavid, A. N. (2015). SafeCandy: System for security, analysis and validation in Android. Sistemas y Telematica, 13(35), 89-102.
-	 									</li>
-	 									<br>
-	 									<li>
-	 										Urcuqui, C., & Navarro, A. N. (2016, April). Machine learning classifiers for android malware analysis. In 2016 IEEE Colombian Conference on Communications and Computing (COLCOM) (pp. 1-6). IEEE.
-	 									</li>
-	 									<br>
-	 									<li>
-	 										Urcuqui, C., & Cadavid, A. N. (2016). Framework for malware analysis in Android. Sistemas & Telematica, 14(37), 45-56.
-	 									</li>
-	 									<br>
-	 									<li>
-	 										Urcuqui, C., Peña, M. G., Quintero, J. L. O., & Cadavid, A. N. (2017). Antidefacement. Sistemas & Telemática, 14(39), 9-27.
-	 									</li>
-										<br>
-	 									<li>
-	 										Urcuqui, C. & Navarro, A. Working together to control website defacement: lessons from Colombia. (2017). https://itu4u.wordpress.com/2017/03/23/working-together-to-control-website-defacement-lessons-from-colombia/
-	 									</li>
-										<br>
-	 									<li>
-	 										Mondragón, O., Arcos, A. F. M., Urcuqui, C., & Cadavid, A. N. (2017). Security control for website defacement. Sistemas & Telemática, 15(41), 45-55.
-	 									</li>
-										<br>
-										<li>
-	 										Urcuqui, C., Navarro, A., Osorio, J., & Garcıa, M. (2017). Machine Learning Classifiers to Detect Malicious Websites. CEUR Workshop Proceedings. Vol 1950, 14-17.
-	 									</li>
-									</ul>
-								</div>
-								<!--	
-								<div style="background-color:brown; height: inherit;">
-									<label id="about_title" style="left: 15%;">Speaker</label>
-									<br>
-									<br>
-									<ul style="font-family: sans-serif; width: 80%">
-										<li> BarCamp Security 2017, Cali. (Presentation) <a href="https://barcamp.se/cali/">link</a>.
-	 									</li>
-	 									<br>
-										<li> Spring School on Networks 2017. (Poster presentation) <a href="http://niclabs.cl/ssn/2017/">link</a>.
-	 									</li>
-	 									<br>
-										<li> Encuentro Regional De Ingenieros Industriales y Administradores - VII ERIIA. (Presentation) <a href="https://businessanalyticse.wixsite.com/eriia">link</a>.
-	 									</li>
-	 									<br>
-										<li> Simposio de Maestria, 11 Congreso Colombiano de Computacion. (Presentation) <a href="http://fup.edu.co/11ccc/">link</a>.
-	 									</li>
-	 									<br>
-										<li> IEEE Colombian Conference on Communications and Computing (COLCOM). (Presentation).
-	 									</li>
-	 									<br>
-	 									<li>
-	 										Black Hat USA 2014. (Attendant).
-	 									</li>
-	 									<br>
-	 									<li>
-	 										 XIV Jornada Internacional de Seguridad Informatica ACIS 2014. (Presentation).
-	 									</li>
-	 									<br>
-	 									<li>
-	 										Academic Mision Silicon Valley 2014. Google, Facebook, Twilio, Oracle, Zynga, Salesforce, Juniper
-	 									</li>
-	 									<br>
-	 									<li>
-	 										VII, IX Jornada de divulgacion de investigacion en Icesi 2014, 2016. (Presentation).
-	 									</li>
-	 									<br>
+    <section id="projects" class="section-block projects-band">
+      <div class="section-heading">
+        <p class="eyebrow">labs</p>
+        <h2>Project portfolio</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="images/andromal.jpg" alt="Android malware analysis visual" />
+          <div>
+            <span class="project-meta">malware / ml</span>
+            <h3>Android malware analysis</h3>
+            <p>Static and dynamic analysis, permissions, malicious behavior, and ML classifiers.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="images/websec.jpg" alt="Web security visual" />
+          <div>
+            <span class="project-meta">web security</span>
+            <h3>Web security and defacement control</h3>
+            <p>Anomaly detection and security monitoring for public and private web infrastructure.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="images/7vit.png" alt="7Vit healthcare project visual" />
+          <div>
+            <span class="project-meta">health data</span>
+            <h3>Healthcare data systems</h3>
+            <p>Mobile and data-oriented systems for patient monitoring and applied research.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="images/cyber2.jpg" alt="Cybersecurity project visual" />
+          <div>
+            <span class="project-meta">ai red teaming</span>
+            <h3>GhostfaceFuzzer</h3>
+            <p>Adversarial fuzzing toolkit for LLMs and image classifiers with jailbreak generation, perturbation pipelines, and evaluation metrics.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="images/project-spamshield-ai.png" alt="Phishing detection and RLHF feedback loop visual" />
+          <div>
+            <span class="project-meta">phishing / rlhf</span>
+            <h3>SpamShieldAI</h3>
+            <p>AI-powered phishing detection with a Streamlit interface, feedback loop, and retraining workflow.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="images/project-mcp-agents.png" alt="MCP and LangGraph multi-agent orchestration visual" />
+          <div>
+            <span class="project-meta">mcp / langgraph</span>
+            <h3>MCP Server / Agent Client</h3>
+            <p>Multi-agent orchestration using MCP, LangGraph, secure toolchains, and controlled tool invocation.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="images/android.png" alt="ORION chatbot visual" />
+          <div>
+            <span class="project-meta">training / assistant</span>
+            <h3>ORION Chatbot</h3>
+            <p>Matrix-themed AI assistant for cybersecurity training, threat-analysis workflows, and interactive learning.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="images/project-enterprise-ai.png" alt="Enterprise AI systems visual" />
+          <div>
+            <span class="project-meta">enterprise ai</span>
+            <h3>Industry AI systems</h3>
+            <p>Recommendation systems, product insights, sales analytics, AI engines, and generative AI solutions across enterprise contexts.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="images/project-open-notebooks.png" alt="Open cybersecurity notebooks and research code visual" />
+          <div>
+            <span class="project-meta">open notebooks</span>
+            <h3>Cybersecurity: Data, Seeds of Chaos</h3>
+            <p>Open-source Python and Jupyter projects including OSINT chatbots, prompt hacking examples, and adversarial ransomware models.</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-	 									<li>
-	 										Icesi Interactiva 2014. (Presentation).
-	 									</li>
-	 									<br>
-	 									<li>
-	 										Icesi Interactiva 2011. (Presentation).
-	 									</li>
-									</ul>
-								</div>-->
-							</div> 
-						</td>
-						<td style="position: absolute; width: 49%; height: 100%; background-color: azure;">
-							<br>
+    <section id="recommendations" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">community</p>
+        <h2>Recommendations</h2>
+      </div>
+      <div class="recommendation-grid">
+        <article class="recommendation-card">
+          <p>"Christian is an outstanding Data Scientist. He combines deep technical expertise with rare soft skills and clearly communicates complex LLM and RAG solutions."</p>
+          <span>Antonio Lopez Crotte · Lead AI Engineer</span>
+        </article>
+        <article class="recommendation-card">
+          <p>"Working with Christian was such a joy. He was reliable, knowledgeable, positive, and always willing to jump into anything at a moment's notice."</p>
+          <span>Grace Schillewaert · AI Governance at Cisco</span>
+        </article>
+        <article class="recommendation-card">
+          <p>"He is a responsible, innovative, proactive professional with strong technical capacity in data science and machine learning, and great human warmth."</p>
+          <span>Karen Espinosa · Data Engineer</span>
+        </article>
+        <article class="recommendation-card">
+          <p>"Christian is passionate about Cybersecurity and Data Science, a scarce profile worldwide. I recommend him for his engagement, experience, and real-sector work."</p>
+          <span>Gerson David Quintero Rodriguez · exCISO</span>
+        </article>
+        <article class="recommendation-card">
+          <p>"Amazing mentor, researcher, human being, friend, and professional. He is passionate about cybersecurity and AI, always up to date and striving for excellence."</p>
+          <span>J. Steven Delgado V. · AI / Machine Learning / MLOps</span>
+        </article>
+        <article class="recommendation-card">
+          <p>"He led the cybersecurity research area, advised undergraduate and master's projects, and produced work published in IEEE conferences and indexed journals."</p>
+          <span>Andres Navarro Cadavid · Research Leader, Universidad Icesi</span>
+        </article>
+      </div>
+    </section>
 
-							<label id="about_title" style="left: 15%;">Speaker</label>
-									
-									<br>
-									<ul style="font-family: sans-serif; width: 80%">
-										<li> BarCamp Security 2017, Cali. (Presentation) <a href="https://barcamp.se/cali/">link</a>.
-	 									</li>
-	 									<br>
-										<li> Spring School on Networks 2017. (Poster presentation) <a href="http://niclabs.cl/ssn/2017/">link</a>.
-	 									</li>
-	 									<br>
-										<li> Encuentro Regional De Ingenieros Industriales y Administradores - VII ERIIA. (Presentation) <a href="https://businessanalyticse.wixsite.com/eriia">link</a>.
-	 									</li>
-	 									<br>
-										<li> Simposio de Maestria, 11 Congreso Colombiano de Computacion. (Presentation) <a href="http://fup.edu.co/11ccc/">link</a>.
-	 									</li>
-	 									<br>
-										<li> IEEE Colombian Conference on Communications and Computing (COLCOM). (Presentation).
-	 									</li>
-	 									<br>
-	 									<li>
-	 										Black Hat USA 2014. (Attendant).
-	 									</li>
-	 									<br>
-	 									<li>
-	 										 XIV Jornada Internacional de Seguridad Informatica ACIS 2014. (Presentation).
-	 									</li>
-	 									<br>
-	 									<li>
-	 										Academic Mision Silicon Valley 2014. Google, Facebook, Twilio, Oracle, Zynga, Salesforce, Juniper
-	 									</li>
-	 									<br>
-	 									<li>
-	 										VII, IX Jornada de divulgacion de investigacion en Icesi 2014, 2016. (Presentation).
-	 									</li>
-	 									<br>
+    <section id="contact" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">connect</p>
+        <h2>Public profiles</h2>
+      </div>
+      <div class="link-grid">
+        <a href="https://github.com/urcuqui">GitHub</a>
+        <a href="https://co.linkedin.com/in/christianurcuqui">LinkedIn</a>
+        <a href="https://scholar.google.com/scholar?q=Christian+Camilo+Urcuqui+Lopez">Google Scholar</a>
+        <a href="https://www.researchgate.net/profile/Christian_Urcuqui">ResearchGate</a>
+        <a href="https://orcid.org/0000-0002-4627-1477">ORCID</a>
+        <a href="http://scienti1.colciencias.gov.co:8081/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001476735">CvLAC</a>
+      </div>
+    </section>
+  </main>
 
-	 									<li>
-	 										Icesi Interactiva 2014. (Presentation).
-	 									</li>
-	 									<br>
-	 									<li>
-	 										Icesi Interactiva 2011. (Presentation).
-	 									</li>
-									</ul>
-						<!--	
-							<label id="about_title" style="left:40%">Projects</label>
-							<br>
-							<br>
-							<br>
-							<ul class="tab">
-							  <li><a href="javascript:void(0)" class="tablinks" onclick="openProject(event, 'Cybersecurity')">Cybersecurity</a></li>
-							  <li><a href="javascript:void(0)" class="tablinks" onclick="openProject(event, 'Data')">Data Science</a></li>
-							  <li><a href="javascript:void(0)" class="tablinks" onclick="openProject(event, 'Entrepreneurship')">Entrepreneurship</a></li>
-							  <li><a href="javascript:void(0)" class="tablinks" onclick="openProject(event, 'Others')">Others</a></li>
-							</ul>
-
-							<div id="Cybersecurity" class="tabcontent">
-							</br>
-								<h3>Cibersecurity</h3>
-
-
-							<table>
-								<tr>
-									<td>
-										<img class="img_projects" id="img_android" src="images/android.png" onclick="openModal(event, 'Cybersecurity_android')"
-										style=" position:inherit; height:200px; width:200px;">
-									</td>
-									<td>
-										<img class="img_projects" src="images/websec.jpg" id="img_websec" style=" position:relative; height:200px; width:200px;" onclick="openModal(event, 'Cybersecurity_web')">
-									</td>
-
-								</tr>
-								<tr>
-								</tr>
-							</table>
-							</div>
-
-							<div id="Data" class="tabcontent">
-								</br>
-								<h3>Data Science</h3>
-
-								<button class="accordion">Anaytics in Energy Data</button>
-								<div class="panel">
-								<p> This project consists in to find insights in big data of an energy company through the application of analytics techniques.
-								</p>
-								</div>
-							</div>
-							<div id="Entrepreneurship" class="tabcontent">
-								</br>
-								<h3>Entrepreneurship</h3>
-
-								<li> Townie
-								</li>
-								<br>
-								<li> FList
-								</li>
-
-							</div>
-							<div id="Data" class="tabcontent">
-								</br>
-								<h3>Data Science</h3>
-
-								<div class="panel">
-								<p> Analytics & Big Data in smart grid </p>
-								</div>
-
-							</div>
-							<div id="Others" class="tabcontent">
-								</br>
-								<h3>Others</h3>
-
-								<li> Programa Estratégico para Desarrollo de Capacidades Tecnológicas en comprobación Técnica del Espectro
-								</li>
-							</div>
-							<!--
-
-								<div class="slideshow-container">
-
-									<div class="mySlides">
-
-										<table class="table_img_text" style="position:absolute; height: 80%;">
-														<tr style="height:100%;">
-																<td style="width: 30%; height:100%;">
-																		<img class="img_projects" src="images/7vit.png" style="top:75%; position:relative; height:150%; width:80%;">
-																</td>
-																<td style="position: absolute;">
-																	<label id="about_title">7Vit</label>
-																		<p id="about_content" style="position:relative;">
-																			7Vit is a mHealth project. The solution was a
-																			<br> electronic daily for captured the information
-																			<br> about the most  important features of a
-																			<br> patient diagnosed with Parkison Disease.
-																			<br> The features had been selected with a result
-																			<br> of research work in final bachelor project.
-																		</p>
-																</td>
-														</tr>
-										</table>
-									</div>
-
-									<div class="mySlides fade">
-
-											<table class="table_img_text" style="position:absolute; height: 80%;">
-													<tr style="height:100%;">
-															<td style="width: 20%; height:100%;">
-																	<img class="img_projects" src="images/andromal.jpg" style="top:40%; position:relative; width: 95%; height: 20%;">															</td>
-															<td style="position: absolute; top:5%;">
-																<label id="about_title">SafeCandy</label>
-																	<p id="about_content" style="position:relative;">
-																		SafeCandy is a system for analysis, validation,
-																		<br> and security configuration of Android applications
-																		<br> that implements static and dynamic
-																		<br> analysis with improved ASEF.
-																	</p>
-															</td>
-													</tr>
-											</table>
-
-									</div>
-
-									<div class="mySlides fade">
-										<table class="table_img_text" style="position:absolute; height: 80%;">
-													<tr style="height:100%;">
-															<td style="width: 30%; height:100%;">
-																	<img class="img_projects" src="images/ITIL.png" style="top:40%; position:relative; width: 80%; height: 25%;">
-															</td>
-															<td style="position: absolute; top:5%;">
-																<label id="about_title">helpPEOPLE Service Management - itSM</label>
-															</br>
-															<label style="font-family: BornAddict; left:5%; position: relative;
-																			font-size: 100%;">Service Level Management<</label>
-																	<p id="about_content" style="position:relative;">
-																		Analyze, design, and developt a new module of Service
-																		<br> Level Management for Pink Elephant
-																		<br> certification
-
-																	</p>
-															</td>
-													</tr>
-											</table>
-									</div>
-									<div class="mySlides fade">
-
-											<table class="table_img_text" style="position:absolute; height: 80%;">
-													<tr style="height:100%;">
-															<td style="width: 20%; height:100%;">
-																	<img class="img_projects" src="images/townie.png" style="top:40%; position:relative; width: 95%; height: 20%;">
-																						</td>
-															<td style="position: absolute; top:5%;">
-																<label id="about_title">Townie</label>
-																	<p id="about_content" style="position:relative;">
-																		Web and mobile system; the solution is a social academic
-																		<br> project to announce events: conferences, meetings,
-																		<br> and others.
-																	</p>
-																	<p id="about_content" style="position:relative; font-size: 80%;"> https://play.google.com/store/apps/details?id=com.kuky.townie </p>
-															</td>
-													</tr>
-											</table>
-									</div>
-									<div class="mySlides fade">
-
-											<table class="table_img_text" style="position:absolute; height: 80%;">
-													<tr style="height:100%;">
-															<td style="width: 20%; height:100%;">
-																	<img class="img_projects" src="images/cyber2.jpg" style="top:40%; position:relative; width: 95%; height: 60%;">
-																						</td>
-															<td style="position: absolute; top:5%;">
-																<label id="about_title">Cybersecurity 2.0</label>
-																	<p id="about_content" style="position:relative;">
-																		the project consists to develop a security
-																		 control based in anomaly detection, that is,
-																		 the solution permits to monitor and to correct the defacement in the web pages.
-																	</p>
-
-															</td>
-													</tr>
-											</table>
-									</div>
-								</div>
-								<br>
-
-								<div style="text-align:center; position: absolute; top: 90%; left: 40%;">
-								  <span class="dot" onclick="currentSlide(1)"></span>
-								  <span class="dot" onclick="currentSlide(2)"></span>
-								  <span class="dot" onclick="currentSlide(3)"></span>
-								  <span class="dot" onclick="currentSlide(4)"></span>
-								  <span class="dot" onclick="currentSlide(5)"></span>
-								</div>
-							-->
-						-->
-						</td>
-				</tr>
-			</table>
-		<!--</div>
-		<script>
-		var slideIndex = 1;
-		showSlides(slideIndex);
-
-		function plusSlides(n) {
-		  showSlides(slideIndex += n);
-		}
-
-		function currentSlide(n) {
-		  showSlides(slideIndex = n);
-		}
-
-		function showSlides(n) {
-		  var i;
-		  var slides = document.getElementsByClassName("mySlides");
-		  var dots = document.getElementsByClassName("dot");
-		  if (n > slides.length) {slideIndex = 1}
-		  if (n < 1) {slideIndex = slides.length}
-		  for (i = 0; i < slides.length; i++) {
-		      slides[i].style.display = "none";
-		  }
-		  for (i = 0; i < dots.length; i++) {
-		      dots[i].className = dots[i].className.replace(" active", "");
-		  }
-		  slides[slideIndex-1].style.display = "block";
-		  dots[slideIndex-1].className += " active";
-		}
-		</script>-->
-<div class="modal_project" id="cybersecurity_modal">
-	<label id="about_title" style="left: 40%; top: 5px;">Android Security</label>
-	<img class="img_projects" src="images/1497519706_fileclose.png" onclick="closeModal(event, 'Cybersecurity_close')"
-	style=" position:absolute; height:50px; width:50px;right: 0px;">
-<br>
-<br>
-		<button class="accordion">Safe Candy</button>
-		<div class="panel">
-			<p>
-				SafeCandy is a client-server architecture system to analysis and to detection of Android malware through a modification of the ASEF. The system
-			implements both static and dynamic analysis of AVDs’ environments architecture. Additionally, the solution implements a cloud architecture that connects
-			various malware databases, for which decision-making. SafeCandy implements various advantages found in the study of the state of the art; in order to measure the performance, we demonstrated its capacities through an experiment that includes different malwares and beningn applications (they are from malicious databases and Google Play respectively).</p>
-		</div>
-		<button class="accordion">Android Security & Machine Learning</button>
-		<div class="panel">
-			<p>This project is a forward of safe candy. During this time we researched and developed a framework to detect malicious software in Android, integrated by static analysis through the evaluation of permissions of benign and malware</p>
-		</div>
-
-</div>
-<div class="modal_project" id="cybersecurity_modal_web">
-	<label id="about_title" style="left: 40%; top: 5px;">Web Security</label>
-	<img class="img_projects" src="images/1497519706_fileclose.png" onclick="closeModal(event, 'Cybersecurity_web_close')"
-	style=" position:absolute; height:50px; width:50px;right: 0px;">
-	<br>
-	<br>
-			<button class="accordion">Ciberseguridad 2.0</button>
-			<div class="panel">
-				<p> It is a project that search to develop a security system to analysis and to prevent the website defacement in public entities sites. Indeed, during these times
-					we explored the state of the art, we worked with some public entities and we proved our system through some experiments with real infraestructures</p>
-			</div>
-
-			<button class="accordion">Security Web Applications</button>
-			<div class="panel">
-				<p>This project has two focuses, firstly to apply an analysis of anomalies and to detection of these in network traffic, and secondly a reseach of how to identify malicious websites through the analysis in web traffic</p>
-			</div>
-</div>
-
-
-		<script>
-			function openProject(evt, projectName) {
-			    var i, tabcontent, tablinks;
-			    tabcontent = document.getElementsByClassName("tabcontent");
-			    for (i = 0; i < tabcontent.length; i++) {
-			        tabcontent[i].style.display = "none";
-			    }
-			    tablinks = document.getElementsByClassName("tablinks");
-			    for (i = 0; i < tablinks.length; i++) {
-			        tablinks[i].className = tablinks[i].className.replace(" active", "");
-			    }
-			    document.getElementById(projectName).style.display = "block";
-			    evt.currentTarget.className += " active";
-			};
-			var acc = document.getElementsByClassName("accordion");
-
-			function openModal(evt, type)
-			{
-				var i, type_button, tablinks;
-				if(type == "Cybersecurity_android")
-				{
-					document.getElementById('cybersecurity_modal').style.visibility ="visible";
-				}
-				if(type == "Cybersecurity_web")
-				{
-					document.getElementById('cybersecurity_modal_web').style.visibility ="visible";
-				}
-			};
-			function closeModal(evt, type)
-			{
-				var i, type_button, tablinks;
-				if(type == "Cybersecurity_close")
-				{
-					document.getElementById('cybersecurity_modal').style.visibility ="hidden";
-				}
-				if(type == "Cybersecurity_web_close")
-				{
-					document.getElementById('cybersecurity_modal_web').style.visibility ="hidden";
-				}
-			};
-
-var i;
-
-for (i = 0; i < acc.length; i++) {
-    acc[i].onclick = function(){
-        /* Toggle between adding and removing the "active" class,
-        to highlight the button that controls the panel */
-        this.classList.toggle("active");
-
-        /* Toggle between hiding and showing the active panel */
-        var panel = this.nextElementSibling;
-        if (panel.style.display === "block") {
-            panel.style.display = "none";
-        } else {
-            panel.style.display = "block";
-        }
-    }
-}
-		</script
-
-	</body>
+  <script src="js/nav.js"></script>
+</body>
 </html>
