@@ -1,392 +1,1395 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta
-    name="description"
-    content="Christian Camilo Urcuqui Lopez: CyberAI researcher and AI security data scientist working on adversarial machine learning, LLM threat modelling, agentic AI security, responsible AI, and threat detection."
-  />
-  <title>Christian Camilo Urcuqui Lopez | CyberAI Researcher</title>
-  <link href="images/favicon.ico" rel="icon" type="image/x-icon" />
-  <link rel="stylesheet" href="css/index.css" />
-</head>
-<body>
-  <canvas id="matrix" aria-hidden="true"></canvas>
-
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Christian Urcuqui home">
-      <span class="brand-mark">CU</span>
-      <span>urcuqui@cyberspace:~$</span>
-    </a>
-    <nav class="nav-links" aria-label="Primary navigation">
-      <a href="#profile">Profile</a>
-      <a href="#ops">Ops</a>
-      <a href="#research">Research</a>
-      <a href="#projects">Projects</a>
-      <a href="#recommendations">Signals</a>
-      <a href="#contact">Links</a>
-    </nav>
-  </header>
-
-  <main id="top">
-    <section class="hero section-grid" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">cyberai researcher / ai security / adversarial ml</p>
-        <h1 id="hero-title">Christian Camilo Urcuqui Lopez</h1>
-        <p class="hero-lede">
-          I build secure AI and data-driven cybersecurity systems across threat
-          detection, adversarial machine learning, LLM threat modelling,
-          agentic AI security, responsible AI, and ethical hacking.
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Christian Urcuqui | CyberAI Researcher &amp; AI Security Consultant</title>
+    <meta
+      name="description"
+      content="AI security research and independent advisory by Christian Urcuqui. Explore open-source agent security labs, AI red teaming, talks and publications.">
+    <link rel="canonical" href="https://urcuqui.github.io/">
+    <meta name="theme-color" content="#070b0d">
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://urcuqui.github.io/">
+    <meta property="og:title" content="Christian Urcuqui | CyberAI Researcher &amp; AI Security Consultant">
+    <meta
+      property="og:description"
+      content="AI security research and independent advisory by Christian Urcuqui. Explore open-source agent security labs, AI red teaming, talks and publications.">
+    <meta property="og:image" content="https://urcuqui.github.io/images/christian-urcuqui-public.jpg">
+    <meta property="og:image:alt" content="Portrait of Christian Urcuqui">
+    <meta name="twitter:card" content="summary">
+    <meta
+      name="twitter:title"
+      content="Christian Urcuqui | CyberAI Researcher &amp; AI Security Consultant">
+    <meta
+      name="twitter:description"
+      content="AI security research and independent advisory by Christian Urcuqui. Explore open-source agent security labs, AI red teaming, talks and publications.">
+    <meta name="twitter:image" content="https://urcuqui.github.io/images/christian-urcuqui-public.jpg">
+    <meta name="twitter:image:alt" content="Christian Urcuqui">
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/index.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://urcuqui.github.io/#christian",
+            "name": "Christian Urcuqui",
+            "alternateName": "Christian Camilo Urcuqui Lopez",
+            "url": "https://urcuqui.github.io/",
+            "image": "https://urcuqui.github.io/images/christian-urcuqui-public.jpg",
+            "jobTitle": "Senior AI Content Engineer",
+            "worksFor": {
+              "@type": "Organization",
+              "name": "TryHackMe"
+            },
+            "affiliation": {
+              "@type": "CollegeOrUniversity",
+              "name": "Universidad Icesi"
+            },
+            "sameAs": [
+              "https://github.com/urcuqui",
+              "https://www.linkedin.com/in/christianurcuqui/",
+              "https://scholar.google.com/citations?user=q6dRgYIAAAAJ",
+              "https://urcuqui.medium.com/",
+              "https://orcid.org/0000-0002-4627-1477",
+              "https://tryhackme.com/p/urcuqui",
+              "https://www.researchgate.net/profile/Christian_Urcuqui"
+            ],
+            "knowsAbout": [
+              "AI security",
+              "Agentic AI security",
+              "MCP security",
+              "Adversarial machine learning",
+              "AI red teaming",
+              "Cybersecurity data science"
+            ]
+          },
+          {
+            "@type": "Book",
+            "name": "Ciberseguridad: los datos, las semillas del caos",
+            "datePublished": "2023",
+            "inLanguage": "es",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Editorial Universidad Icesi"
+            },
+            "url": "https://www.icesi.edu.co/editorial/ciberseguridad-datos-caos/",
+            "image": "https://urcuqui.github.io/images/books/ciberseguridad-datos-caos.webp",
+            "contributor": {
+              "@id": "https://urcuqui.github.io/#christian"
+            }
+          },
+          {
+            "@type": "Book",
+            "name": "Ciberseguridad: los datos tienen la respuesta",
+            "datePublished": "2022",
+            "inLanguage": "es",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Editorial Universidad Icesi"
+            },
+            "url": "https://www.icesi.edu.co/editorial/ciberseguridad-datos/",
+            "image": "https://urcuqui.github.io/images/books/ciberseguridad-datos.webp",
+            "contributor": {
+              "@id": "https://urcuqui.github.io/#christian"
+            }
+          },
+          {
+            "@type": "Book",
+            "name": "Ciberseguridad: un enfoque desde la ciencia de datos",
+            "datePublished": "2018",
+            "inLanguage": "es",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Editorial Universidad Icesi"
+            },
+            "url": "https://www.icesi.edu.co/editorial/ciberseguridad/",
+            "image": "https://urcuqui.github.io/images/books/ciberseguridad.webp",
+            "contributor": {
+              "@id": "https://urcuqui.github.io/#christian"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Machine Learning Classifiers to Detect Malicious Websites",
+            "datePublished": "2017",
+            "url": "https://ceur-ws.org/Vol-1950/paper4.pdf",
+            "author": {
+              "@id": "https://urcuqui.github.io/#christian"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Security control for website defacement",
+            "datePublished": "2017",
+            "url": "https://doi.org/10.18046/syt.v15i41.2442",
+            "author": {
+              "@id": "https://urcuqui.github.io/#christian"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Machine learning classifiers for Android malware analysis",
+            "datePublished": "2016",
+            "url": "https://doi.org/10.1109/ColComCon.2016.7516385",
+            "author": {
+              "@id": "https://urcuqui.github.io/#christian"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "Framework for malware analysis in Android",
+            "datePublished": "2016",
+            "url": "https://doi.org/10.18046/syt.v14i37.2241",
+            "author": {
+              "@id": "https://urcuqui.github.io/#christian"
+            }
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "name": "SafeCandy: System for security, analysis and validation in Android",
+            "datePublished": "2015",
+            "url": "https://doi.org/10.18046/syt.v13i35.2154",
+            "author": {
+              "@id": "https://urcuqui.github.io/#christian"
+            }
+          },
+          {
+            "@type": "Service",
+            "serviceType": "AI Red Teaming & Adversarial Evaluation",
+            "provider": {
+              "@id": "https://urcuqui.github.io/#christian"
+            },
+            "url": "https://urcuqui.github.io/#services"
+          },
+          {
+            "@type": "Service",
+            "serviceType": "AI Security Assessment & Threat Modelling",
+            "provider": {
+              "@id": "https://urcuqui.github.io/#christian"
+            },
+            "url": "https://urcuqui.github.io/#services"
+          },
+          {
+            "@type": "Service",
+            "serviceType": "Secure AI Architecture",
+            "provider": {
+              "@id": "https://urcuqui.github.io/#christian"
+            },
+            "url": "https://urcuqui.github.io/#services"
+          },
+          {
+            "@type": "Service",
+            "serviceType": "AI for Cybersecurity",
+            "provider": {
+              "@id": "https://urcuqui.github.io/#christian"
+            },
+            "url": "https://urcuqui.github.io/#services"
+          },
+          {
+            "@type": "Service",
+            "serviceType": "Applied Research & Prototyping",
+            "provider": {
+              "@id": "https://urcuqui.github.io/#christian"
+            },
+            "url": "https://urcuqui.github.io/#services"
+          },
+          {
+            "@type": "Service",
+            "serviceType": "Corporate Training & Workshops",
+            "provider": {
+              "@id": "https://urcuqui.github.io/#christian"
+            },
+            "url": "https://urcuqui.github.io/#services"
+          }
+        ]
+      }
+    </script>
+    <script src="js/nav.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#top">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#top" aria-label="urcuqui home — Christian Urcuqui">
+          <svg
+            aria-hidden="true"
+            width="32"
+            height="26"
+            viewBox="0 0 32 26"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3.8"
+          >
+            <path d="m2 3 10 10L2 23m13 -1h15" />
+          </svg>
+          urcuqui
+        </a>
+        <button type="button" id="menu" aria-expanded="false" aria-controls="nav" hidden>
+          Menu
+          <span></span>
+        </button>
+        <nav id="nav" aria-label="Main">
+          <a href="#top">Home</a>
+          <a href="#research">Research</a>
+          <a href="#projects">Projects</a>
+          <a href="#services">Services</a>
+          <a href="#talks" aria-label="Talks &amp; Workshops">Talks</a>
+          <a href="#publications" aria-label="Publications &amp; Books">Publications</a>
+          <a href="#about">About</a>
+          <a class="out" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="top" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap intro">
+          <div class="copy">
+            <p class="eyebrow">
+              <span></span>
+              CyberAI Researcher
+            </p>
+            <h1 id="hero-title">Christian Urcuqui</h1>
+            <p class="tagline">
+              Breaking and defending
+              <em>AI systems.</em>
+            </p>
+            <p class="lede">
+              Exploring the attack surfaces, trust boundaries, and resilience of intelligent systems through
+              applied research, adversarial experimentation, and cybersecurity education.
+            </p>
+            <div class="actions">
+              <a class="btn primary down" href="#research">Explore my research</a>
+              <a class="btn out" href="#services">Work with me</a>
+            </div>
+            <div class="social">
+              <a href="https://github.com/urcuqui" aria-label="GitHub" title="GitHub">
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                  />
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/christianurcuqui/" aria-label="LinkedIn" title="LinkedIn">
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm2 8v10h3V9Zm1.5-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM10 9v10h3v-5.3c0-2.9 4-3.2 4 .1V19h3v-6.2c0-5.2-5.2-4.9-7-2.5V9Z"
+                    fill-rule="evenodd"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://scholar.google.com/citations?user=q6dRgYIAAAAJ"
+                aria-label="Google Scholar"
+                title="Google Scholar"
+              >
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"
+                  />
+                </svg>
+              </a>
+              <a href="https://urcuqui.medium.com/" aria-label="Medium" title="Medium">
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <circle cx="7" cy="12" r="7" />
+                  <ellipse cx="18" cy="12" rx="3.5" ry="6.7" />
+                  <ellipse cx="23" cy="12" rx="1" ry="6" />
+                </svg>
+              </a>
+              <a href="mailto:ulcamilo@gmail.com" aria-label="Email" title="Email">
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <g stroke="currentColor" fill="none" stroke-width="1.8">
+                    <rect x="2" y="4" width="20" height="16" rx="3" />
+                    <path d="m3 6 9 7 9-7" />
+                  </g>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="visual">
+            <svg width="0" height="0" aria-hidden="true" class="mask">
+              <defs>
+                <clipPath id="silhouette" clipPathUnits="objectBoundingBox">
+                  <path
+                    transform="scale(.0025)"
+                    d="M107 400L108 328 101 306 94 276 85 249Q82 241 86 220L91 201Q92 189 111 175L138 159 156 147Q167 137 163 108Q158 106 151 95Q147 81 153 82L153 50Q153 28 170 24L171 21 186 13 201 11 210 14 216 19 225 20 233 31 236 34 236 43Q240 51 237 65L236 85Q242 85 235 104Q233 121 224 131L221 159 258 181Q287 193 298 216L310 237 316 253Q330 265 330 271L330 302Q329 321 317 320L277 320 282 400Z"
+                  />
+                </clipPath>
+              </defs>
+            </svg>
+            <div class="frame" aria-hidden="true"></div>
+            <div class="portrait">
+              <img
+                src="images/christian-urcuqui-public.jpg"
+                fetchpriority="high"
+                width="400"
+                height="400"
+                alt="Christian Urcuqui with arms folded">
+            </div>
+            <aside class="terminal" aria-label="Profile terminal">
+              <div class="commands" role="group" aria-label="Profile commands" hidden>
+                <button type="button" aria-pressed="true" aria-controls="whoami">whoami</button>
+                <button type="button" aria-pressed="false" aria-controls="stack">stack</button>
+                <button type="button" aria-pressed="false" aria-controls="impact">impact</button>
+              </div>
+              <div id="terminal-output" aria-live="polite" aria-atomic="true">
+                <p id="whoami">
+                  Senior AI Content Engineer
+                  <span>@ TryHackMe</span>
+                </p>
+                <p id="stack" hidden>Python · PyTorch · LangGraph · Docker</p>
+                <p id="impact" hidden>
+                  3 books · Lecturer
+                  <span>@ Universidad Icesi</span>
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+      <section id="research" class="section wrap">
+        <div class="heading">
+          <h2>Research focus</h2>
+          <a class="accent down" href="#projects">View open-source projects</a>
+        </div>
+        <div class="grid research">
+          <a class="focus" href="#phantom">
+            <img alt="" src="images/agents.svg" width="400" height="180">
+            <h3>Agentic AI security</h3>
+            <p>
+              How do autonomous cybersecurity agents behave under pressure, and what can defenders observe?
+            </p>
+          </a>
+          <a class="focus" href="#break">
+            <img alt="" src="images/llm.svg" width="400" height="180">
+            <h3>LLM &amp; RAG security</h3>
+            <p>When does retrieved content become an instruction? I study prompt injection and tool abuse.</p>
+          </a>
+          <a class="focus" href="#mlbreak">
+            <img alt="" src="images/ml.svg" width="400" height="180">
+            <h3>Adversarial ML</h3>
+            <p>
+              I test how changes to inputs and training data affect model decisions and how to evaluate
+              defences.
+            </p>
+          </a>
+          <a class="focus" href="#shield">
+            <img alt="" src="images/mcp.svg" width="400" height="180">
+            <h3>MCP security</h3>
+            <p>
+              I map trust boundaries between agents and tools to design secure AI architectures and test
+              permissions.
+            </p>
+          </a>
+        </div>
+        <p class="related">
+          Explore
+          <a href="#publications">published work</a>
+          on AI for cybersecurity,
+          <a href="#services">AI threat modelling</a>
+          or
+          <a href="#talks">hands-on workshops</a>
+          .
         </p>
-        <div class="command-panel" aria-label="Interactive command console">
-          <div class="terminal-bar">
-            <span></span><span></span><span></span>
+      </section>
+      <section id="projects" class="section wrap">
+        <div class="heading">
+          <h2>Open-source projects</h2>
+          <a class="out accent" href="https://github.com/urcuqui">Connect on GitHub</a>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+          <button type="button" data-filter="agents" aria-pressed="false">AI agents</button>
+          <button type="button" data-filter="ml" aria-pressed="false">Model security</button>
+          <button type="button" data-filter="learn" aria-pressed="false">Learning labs</button>
+          <button type="button" data-filter="intel" aria-pressed="false">Monitoring</button>
+        </div>
+        <span class="sr" role="status"></span>
+        <div class="grid cards">
+          <article class="card" id="phantom" data-topic="agents">
+            <img
+              src="images/projects/phantom.svg"
+              width="400"
+              height="180"
+              loading="lazy"
+              alt="Phantom mark and observation points">
+            <div class="body">
+              <span class="meta">Autonomous agents · Active research</span>
+              <h3>CTF-Phantom</h3>
+              <p>
+                Studying how agents interact with deception in CTF challenges and how defenders might detect
+                or mitigate automated play.
+              </p>
+              <div class="tags">
+                <span>Agent behaviour</span>
+                <span>Monitoring</span>
+              </div>
+              <div class="links">
+                <a
+                  class="out"
+                  href="https://github.com/urcuqui/CTF-Phantom"
+                  aria-label="CTF-Phantom on GitHub"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="weapon" data-topic="agents">
+            <img
+              src="images/projects/weapon.svg"
+              width="400"
+              height="180"
+              loading="lazy"
+              alt="Three connected validation environments">
+            <div class="body">
+              <span class="meta">AI for cybersecurity</span>
+              <h3>weaponAIzer</h3>
+              <p>
+                A multi-agent pipeline for vulnerability research, patch validation in reproducible Docker
+                labs and defensive reporting for detection engineers.
+              </p>
+              <div class="tags">
+                <span>Patch analysis</span>
+                <span>Docker</span>
+              </div>
+              <div class="links">
+                <a
+                  class="out"
+                  href="https://github.com/urcuqui/weaponAIzer"
+                  aria-label="weaponAIzer on GitHub"
+                >
+                  GitHub
+                </a>
+                <a class="out" href="#defcon">DEF CON 34</a>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="break" data-topic="agents learn">
+            <img
+              src="images/projects/break.svg"
+              width="400"
+              height="180"
+              loading="lazy"
+              alt="An agent network separated from a tool by a broken connection">
+            <div class="body">
+              <span class="meta">Agentic AI security</span>
+              <h3>AgentBreak</h3>
+              <p>
+                An isolated lab for replaying prompt injection and tool abuse scenarios to test where an
+                agent’s permissions should end.
+              </p>
+              <div class="tags">
+                <span>LLMs</span>
+                <span>Tool abuse</span>
+              </div>
+              <div class="links">
+                <a class="out" href="https://github.com/urcuqui/AgentBreak" aria-label="AgentBreak on GitHub">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="shield" data-topic="agents learn">
+            <img
+              src="images/projects/shield.svg"
+              width="400"
+              height="180"
+              loading="lazy"
+              alt="A shield between two sets of tool connections">
+            <div class="body">
+              <span class="meta">Protocol security</span>
+              <h3>MCP-SHIELD</h3>
+              <p>
+                Compare tool permissions and policy checks in a Model Context Protocol lab. Follow what
+                happens when an agent trusts the wrong tool.
+              </p>
+              <div class="tags">
+                <span>MCP</span>
+                <span>Access control</span>
+              </div>
+              <div class="links">
+                <a class="out" href="https://github.com/urcuqui/MCP-SHIELD" aria-label="MCP-SHIELD on GitHub">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="orion" data-topic="ml agents">
+            <img
+              src="images/projects/orion.svg"
+              width="400"
+              height="180"
+              loading="lazy"
+              alt="Three intersecting experimental orbits">
+            <div class="body">
+              <span class="meta">AI security evaluation</span>
+              <h3>Orion</h3>
+              <p>
+                Turn threat models into experiments across traditional ML, generative AI and agents. Record
+                evidence and retest controls after changes.
+              </p>
+              <div class="tags">
+                <span>Threat modelling</span>
+                <span>Retesting</span>
+              </div>
+              <div class="links">
+                <a class="out" href="https://github.com/urcuqui/Orion" aria-label="Orion on GitHub">GitHub</a>
+                <a class="out" href="#dragon">DragonJAR recording</a>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="fuzzer" data-topic="ml">
+            <img
+              src="images/projects/fuzzer.svg"
+              width="400"
+              height="180"
+              loading="lazy"
+              alt="Input signal with irregular peaks">
+            <div class="body">
+              <span class="meta">Adversarial inputs</span>
+              <h3>GhostfaceFuzzer</h3>
+              <p>
+                A small AI fuzzing lab for exploring message classification, encoded inputs and simulated load
+                with a metrics dashboard.
+              </p>
+              <div class="tags">
+                <span>Text</span>
+                <span>Evaluation</span>
+              </div>
+              <div class="links">
+                <a
+                  class="out"
+                  href="https://github.com/urcuqui/GhostfaceFuzzer"
+                  aria-label="GhostfaceFuzzer on GitHub"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="observatory" data-topic="intel">
+            <img
+              src="images/projects/observatory.webp"
+              width="400"
+              height="180"
+              loading="lazy"
+              alt="CyberAI Observatory radar view of topic clusters with demo data">
+            <div class="body">
+              <span class="meta">Research monitoring</span>
+              <h3>CyberAI Observatory</h3>
+              <p>
+                Track AI security research, emerging vulnerabilities and defensive techniques over time.
+                Explore trends and ideas for teaching labs using included demo data.
+              </p>
+              <div class="tags">
+                <span>Intelligence</span>
+                <span>Trend analysis</span>
+              </div>
+              <div class="links">
+                <a
+                  class="out"
+                  href="https://github.com/urcuqui/cyberai-observatory"
+                  aria-label="CyberAI Observatory on GitHub"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="mlbreak" data-topic="ml learn">
+            <img
+              src="images/projects/mlbreak.svg"
+              width="400"
+              height="180"
+              loading="lazy"
+              alt="Wireframe model response surface">
+            <div class="body">
+              <span class="meta">Adversarial machine learning</span>
+              <h3>MLBreak</h3>
+              <p>
+                Compare model behaviour before and after hardening, then replay experiments as regression
+                tests in a local teaching lab.
+              </p>
+              <div class="tags">
+                <span>Robustness</span>
+                <span>Regression tests</span>
+              </div>
+              <div class="links">
+                <a class="out" href="https://github.com/urcuqui/MLBreak" aria-label="MLBreak on GitHub">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="card" id="privacy" data-topic="ml learn">
+            <img
+              src="images/projects/privacy.svg"
+              width="400"
+              height="180"
+              loading="lazy"
+              alt="A lock between distributed learning nodes">
+            <div class="body">
+              <span class="meta">Privacy engineering</span>
+              <h3>PrivacyML-Lab</h3>
+              <p>
+                A browser lab for exploring the trade-offs between privacy and utility through differential
+                privacy and federated learning simulations.
+              </p>
+              <div class="tags">
+                <span>Privacy</span>
+                <span>Simulation</span>
+              </div>
+              <div class="links">
+                <a
+                  class="out"
+                  href="https://github.com/urcuqui/PrivacyML-Lab"
+                  aria-label="PrivacyML-Lab on GitHub"
+                >
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <details class="archive">
+          <summary>Research &amp; Project Archive</summary>
+          <div class="grid cards">
+            <article>
+              <img
+                src="images/andromal.jpg"
+                alt="Android malware analysis visual"
+                loading="lazy"
+                width="300"
+                height="160">
+              <h3>Android malware analysis</h3>
+              <p>Static and dynamic analysis, permissions, malicious behavior, and ML classifiers.</p>
+            </article>
+            <article>
+              <img
+                src="images/websec.jpg"
+                alt="Web security visual"
+                loading="lazy"
+                width="300"
+                height="160">
+              <h3>Web security and defacement control</h3>
+              <p>Anomaly detection and security monitoring for public and private web infrastructure.</p>
+            </article>
+            <article>
+              <img
+                src="images/7vit.png"
+                alt="7Vit healthcare project visual"
+                loading="lazy"
+                width="300"
+                height="160">
+              <h3>Healthcare data systems</h3>
+              <p>Mobile and data-oriented systems for patient monitoring and applied research.</p>
+            </article>
+            <article>
+              <img
+                src="images/archive/project-spamshield-ai.webp"
+                alt="Phishing detection and RLHF feedback loop visual"
+                loading="lazy"
+                width="300"
+                height="160">
+              <h3>SpamShieldAI</h3>
+              <p>
+                AI-powered phishing detection with a Streamlit interface, feedback loop, and retraining
+                workflow.
+              </p>
+            </article>
+            <article>
+              <img
+                src="images/archive/project-mcp-agents.webp"
+                alt="MCP and LangGraph multi-agent orchestration visual"
+                loading="lazy"
+                width="300"
+                height="160">
+              <h3>MCP Server / Agent Client</h3>
+              <p>
+                Multi-agent orchestration using MCP, LangGraph, secure toolchains, and controlled tool
+                invocation.
+              </p>
+            </article>
+            <article>
+              <img
+                src="images/android.png"
+                alt="ORION chatbot visual"
+                loading="lazy"
+                width="300"
+                height="160">
+              <h3>ORION Chatbot</h3>
+              <p>
+                An earlier Matrix-themed assistant for cybersecurity training, distinct from the Orion
+                evaluation framework.
+              </p>
+            </article>
+            <article>
+              <img
+                src="images/archive/project-enterprise-ai.webp"
+                alt="Enterprise AI systems visual"
+                loading="lazy"
+                width="300"
+                height="160">
+              <h3>Industry AI systems</h3>
+              <p>
+                Recommendation systems, product insights, sales analytics, AI engines, and generative AI
+                solutions across enterprise contexts.
+              </p>
+            </article>
+            <article>
+              <img
+                src="images/archive/project-open-notebooks.webp"
+                alt="Open cybersecurity notebooks and research code visual"
+                loading="lazy"
+                width="300"
+                height="160">
+              <h3>Ciberseguridad notebooks</h3>
+              <p>
+                Open-source Python and Jupyter projects including OSINT chatbots, prompt hacking examples, and
+                adversarial ransomware models.
+              </p>
+            </article>
+            <article>
+              <img
+                src="images/cyber2.jpg"
+                alt="Original GhostfaceFuzzer artwork of a hooded figure among binary digits"
+                loading="lazy"
+                width="271"
+                height="186">
+              <h3>Early AI fuzzing research</h3>
+              <p>
+                The original GhostfaceFuzzer proposal covered adversarial testing for language and image
+                models. See the <a class="accent" href="#fuzzer">current project</a> for the public lab’s scope.
+              </p>
+            </article>
           </div>
-          <pre id="terminal-output">booting profile...</pre>
-          <div class="terminal-actions">
-            <button class="command-button is-active" data-command="whoami">whoami</button>
-            <button class="command-button" data-command="stack">stack</button>
-            <button class="command-button" data-command="impact">impact</button>
+        </details>
+      </section>
+      <section id="services" class="section wrap">
+        <div class="heading"><h2>AI Security &amp; Advisory Services</h2></div>
+        <p class="lead">
+          Helping organisations understand, evaluate, and strengthen the security of AI-powered systems
+          through applied research, adversarial testing, secure architecture, and specialised training.
+        </p>
+        <div class="grid offerings">
+          <details>
+            <summary>
+              <span class="meta">01</span>
+              <span>
+                <strong>AI Red Teaming &amp; Adversarial Evaluation</strong>
+                <span>Can untrusted input change what your AI system is allowed to do?</span>
+              </span>
+            </summary>
+            <dl>
+              <dt>For</dt>
+              <dd>AI product teams and security leads</dd>
+              <dt>Proposed engagement</dt>
+              <dd>
+                Design an evaluation with your team, then test generative AI, agents, retrieval pipelines and
+                ML models for prompt injection, boundary failures and adversarial inputs.
+              </dd>
+              <dt>Possible deliverables</dt>
+              <dd>A test plan, reproducible cases and a technical report with recommended fixes.</dd>
+            </dl>
+          </details>
+          <details>
+            <summary>
+              <span class="meta">02</span>
+              <span>
+                <strong>AI Security Assessment &amp; Threat Modelling</strong>
+                <span>Which AI risks need attention before the next release?</span>
+              </span>
+            </summary>
+            <dl>
+              <dt>For</dt>
+              <dd>Product owners, architects and risk teams</dd>
+              <dt>Proposed engagement</dt>
+              <dd>
+                Map the application’s attack surface, model AI-specific threats and review existing controls
+                against the highest-risk scenarios.
+              </dd>
+              <dt>Possible deliverables</dt>
+              <dd>A threat model and a remediation roadmap ranked by impact and urgency.</dd>
+            </dl>
+          </details>
+          <details>
+            <summary>
+              <span class="meta">03</span>
+              <span>
+                <strong>Secure AI Architecture</strong>
+                <span>How much access should an agent have to your tools and data?</span>
+              </span>
+            </summary>
+            <dl>
+              <dt>For</dt>
+              <dd>Platform teams and engineering leaders</dd>
+              <dt>Proposed engagement</dt>
+              <dd>
+                Review agent architecture, MCP capabilities, tool permissions, sandboxing and isolation. Trace
+                dependencies across the AI supply chain and development lifecycle.
+              </dd>
+              <dt>Possible deliverables</dt>
+              <dd>An annotated architecture, permission matrix and secure development recommendations.</dd>
+            </dl>
+          </details>
+          <details>
+            <summary>
+              <span class="meta">04</span>
+              <span>
+                <strong>AI for Cybersecurity</strong>
+                <span>Will an AI-assisted workflow improve the way analysts investigate alerts?</span>
+              </span>
+            </summary>
+            <dl>
+              <dt>For</dt>
+              <dd>Security operations and detection teams</dd>
+              <dt>Proposed engagement</dt>
+              <dd>
+                Compare AI tools with existing workflows. Pilot machine learning for threat detection,
+                behavioural analysis or automation of routine triage.
+              </dd>
+              <dt>Possible deliverables</dt>
+              <dd>An evaluation scorecard, a pilot workflow and criteria for human review.</dd>
+            </dl>
+          </details>
+          <details>
+            <summary>
+              <span class="meta">05</span>
+              <span>
+                <strong>Applied Research &amp; Prototyping</strong>
+                <span>How can you check whether a proposed defence works in your environment?</span>
+              </span>
+            </summary>
+            <dl>
+              <dt>For</dt>
+              <dd>Research groups and R&amp;D teams</dd>
+              <dt>Proposed engagement</dt>
+              <dd>
+                Define a hypothesis together, build a security proof of concept in a reproducible environment
+                and benchmark it against a baseline.
+              </dd>
+              <dt>Possible deliverables</dt>
+              <dd>An experimental prototype, a documented methodology and a feasibility assessment.</dd>
+            </dl>
+          </details>
+          <details>
+            <summary>
+              <span class="meta">06</span>
+              <span>
+                <strong>Corporate Training &amp; Workshops</strong>
+                <span>Can your engineers recognise and address AI security failures in practice?</span>
+              </span>
+            </summary>
+            <dl>
+              <dt>For</dt>
+              <dd>Security, data science and software engineering teams</dd>
+              <dt>Proposed engagement</dt>
+              <dd>
+                Tailor a hands-on workshop covering AI security fundamentals, agent permissions, LLM prompt
+                injection, adversarial ML and secure development.
+              </dd>
+              <dt>Possible deliverables</dt>
+              <dd>Custom labs, guided exercises and training materials for your team.</dd>
+            </dl>
+          </details>
+        </div>
+        <div class="call">
+          <div>
+            <h3>Let's discuss your AI security challenges.</h3>
+            <p>
+              I offer advisory services independently. TryHackMe does not provide or endorse these services.
+            </p>
+          </div>
+          <div class="actions">
+            <a class="out btn primary" href="mailto:ulcamilo@gmail.com?subject=AI%20security%20advisory">
+              Email me
+            </a>
+            <a class="out btn" href="https://www.linkedin.com/in/christianurcuqui/">LinkedIn</a>
           </div>
         </div>
-      </div>
-
-      <aside class="identity-panel" aria-label="Identity summary">
-        <div class="portrait-frame">
-          <img src="images/christian-urcuqui-public.jpg" alt="Christian Camilo Urcuqui Lopez" />
+      </section>
+      <section id="talks" class="section wrap">
+        <div class="heading">
+          <h2>Talks &amp; Workshops</h2>
+          <a class="out accent" href="mailto:ulcamilo@gmail.com?subject=Speaking%20invitation">
+            Invite me to speak
+          </a>
         </div>
-        <div class="signal-list">
-          <span>CyberAI Researcher</span>
-          <span>ORCID: 0000-0002-4627-1477</span>
-          <span>11+ years building AI, security, and data systems</span>
+        <article id="defcon" class="feature">
+          <img
+            src="images/defcon-34.webp"
+            alt="Christian Urcuqui and Andrea Brosio presenting at DEF CON 34 Demo Labs in Las Vegas"
+            loading="lazy"
+            width="960"
+            height="1280">
+          <div>
+            <span class="meta">DEF CON 34 · 2026 · Demo Labs Track 6</span>
+            <h3>AI Pipeline for N-days Weaponization</h3>
+            <p>
+              Andrea Brosio and I demonstrated how a team of AI agents can analyse an upstream patch,
+              reproduce a vulnerability in a Docker lab and record evidence for patch validation and detection
+              engineering.
+            </p>
+            <p class="venue">
+              Las Vegas Convention Center, Exhibit Hall West 3
+              <br>
+              Friday at 11:00 · Saturday at 15:00 · 45 minutes
+            </p>
+            <div class="links">
+              <a class="out" href="https://defcon.org/html/defcon-34/dc-34-demolabs.html#content_66492">
+                Programme
+              </a>
+              <a
+                class="out"
+                href="https://www.linkedin.com/posts/christianurcuqui_defcon34-defcon-cybersecurity-activity-7492580612680200193-HVnu"
+              >
+                My recap &amp; photos
+              </a>
+              <a class="out" href="https://github.com/urcuqui/weaponAIzer">weaponAIzer</a>
+            </div>
+            <p class="note">
+              The programme lists Andrea Brosio and Arun Nair. My recap and photos document the live
+              presentation with Andrea.
+            </p>
+          </div>
+        </article>
+        <div class="events">
+          <article>
+            <span class="meta">PyCon Colombia 2026 · Medellín</span>
+            <div>
+              <h3>Hacking AI Agents with Python</h3>
+              <p>Talk in Spanish · Agent permissions, retrieval and prompt injection</p>
+            </div>
+            <a class="out" href="https://2026.pycon.co/speakers/christian-urcuqui/">Programme</a>
+          </article>
+          <article>
+            <span class="meta">Ekoparty 2025 · Buenos Aires</span>
+            <div>
+              <h3 lang="es">Python para hacking de machine learning</h3>
+              <p class="award">Best Talk · AI Resilience Hub</p>
+            </div>
+            <a class="out" href="https://www.youtube.com/watch?v=0HqIlOlw-lE">Recording</a>
+          </article>
+          <article>
+            <span class="meta">Ekoparty 2025 · Buenos Aires</span>
+            <div>
+              <h3 lang="es">Hackeando la inteligencia artificial</h3>
+              <p>Workshop · Red Team Space</p>
+            </div>
+            <div class="links">
+              <a class="out" href="https://ekoparty.org/agenda/">Programme</a>
+              <a class="out" href="https://github.com/urcuqui/Workshops/tree/main/ekoparty%202025">Labs</a>
+            </div>
+          </article>
+          <article id="dragon">
+            <span class="meta">DragonJAR · Recording</span>
+            <div>
+              <h3 lang="es">Cómo hackear IA con el framework Orion</h3>
+              <p>Talk · Adversarial evaluation of AI models</p>
+            </div>
+            <a class="out" href="https://www.youtube.com/watch?v=PkyxD1Hr2s4">Recording</a>
+          </article>
+          <article>
+            <span class="meta">Ekoparty 2021</span>
+            <div>
+              <h3>System for Deepfake Detection – DeepAudioDetector</h3>
+              <p>Main track · Research with Universidad Icesi students</p>
+            </div>
+            <a class="out" href="https://www.icesi.edu.co/6728-icesistas-presente-en-la-ekoparty-2021/">
+              Icesi announcement
+            </a>
+          </article>
+          <article>
+            <span class="meta">BSides Colombia 2019 · Bogotá</span>
+            <div>
+              <h3 lang="es">Aprendizaje seguro</h3>
+              <p>Talk · Secure machine learning</p>
+            </div>
+            <a
+              class="out"
+              href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001476735"
+            >
+              CvLAC record
+            </a>
+          </article>
+          <article>
+            <span class="meta">IEEE COLCOM 2016 · Cartagena</span>
+            <div>
+              <h3>Machine Learning Classifiers for Android Malware Analysis</h3>
+              <p>Conference presentation · Universidad Icesi</p>
+            </div>
+            <a class="out" href="https://doi.org/10.1109/ColComCon.2016.7516385">Paper</a>
+          </article>
         </div>
-      </aside>
-    </section>
-
-    <section id="profile" class="section-block">
-      <div class="section-heading">
-        <p class="eyebrow">profile</p>
-        <h2>Cybersecurity through data science</h2>
-      </div>
-      <div class="profile-grid">
-        <article class="glass-panel">
-          <h3>Mission</h3>
+        <details>
+          <summary>More community contributions</summary>
           <p>
-            CyberAI researcher and security data scientist working at the
-            intersection of artificial intelligence and cybersecurity. Focused on
-            identifying vulnerabilities, attack surfaces, and resilient defenses
-            for modern AI architectures.
+            I’ve spoken or led training at over 40 workshops and conferences. My conference history also
+            includes DragonJARCON, InfoSec Jupyterthon and Code Your Future.
           </p>
-        </article>
-        <article class="glass-panel">
-          <h3>Research Interests</h3>
-          <div class="tag-cloud">
-            <span>Threat detection</span>
-            <span>AI security</span>
-            <span>Adversarial ML</span>
-            <span>LLM threat modelling</span>
-            <span>Agentic AI systems</span>
-            <span>Influence operations</span>
-            <span>Multi-agent MCP</span>
-            <span>Secure learning</span>
-            <span>Responsible AI</span>
+          <div class="links"><a class="out" href="https://github.com/urcuqui">Speaker bio</a></div>
+        </details>
+      </section>
+      <section id="publications" class="section wrap">
+        <div class="heading">
+          <h2>Publications &amp; Books</h2>
+          <div class="links">
+            <a class="out" href="https://scholar.google.com/citations?user=q6dRgYIAAAAJ">Google Scholar</a>
+            <a class="out" href="https://orcid.org/0000-0002-4627-1477">ORCID</a>
           </div>
-        </article>
-        <article class="glass-panel">
-          <h3>Books</h3>
-          <ul class="clean-list">
-            <li>Cybersecurity: An Approach Based on Data Science</li>
-            <li>Cybersecurity: Data Holds the Answer</li>
-            <li>Cybersecurity: Data, the Seeds of Chaos</li>
-          </ul>
-        </article>
-      </div>
-      <div class="profile-grid profile-grid-wide">
-        <article class="glass-panel">
-          <h3>Congresses</h3>
-          <div class="tag-cloud">
-            <span>DEF CON</span>
-            <span>Ekoparty</span>
-            <span>DragonJARCON</span>
-            <span>BSides</span>
-            <span>PyCon Colombia</span>
-            <span>InfoSec Jupyterthon</span>
-            <span>Red Team Space</span>
-            <span>Code Your Future</span>
+        </div>
+        <div class="grid cards">
+          <article class="card book">
+            <img
+              src="images/books/ciberseguridad-datos-caos.webp"
+              width="660"
+              height="440"
+              alt="Cover of Ciberseguridad: los datos, las semillas del caos"
+              loading="lazy">
+            <div class="body">
+              <span class="meta">Editorial Universidad Icesi · 2023</span>
+              <h3 lang="es">Ciberseguridad: los datos, las semillas del caos</h3>
+              <p>
+                Five research projects on topics including black-box model evaluation, front-end security and
+                payment fraud.
+              </p>
+              <div class="links">
+                <a
+                  class="out"
+                  href="https://www.icesi.edu.co/editorial/ciberseguridad-datos-caos/"
+                  aria-label="Publisher — Ciberseguridad: los datos, las semillas del caos"
+                >
+                  Publisher
+                </a>
+                <a class="out" href="https://www.youtube.com/watch?v=h9_bHihzJwo">PyCon talk</a>
+              </div>
+            </div>
+          </article>
+          <article class="card book">
+            <img
+              src="images/books/ciberseguridad-datos.webp"
+              width="660"
+              height="440"
+              alt="Cover of Ciberseguridad: los datos tienen la respuesta"
+              loading="lazy">
+            <div class="body">
+              <span class="meta">Editorial Universidad Icesi · 2022</span>
+              <h3 lang="es">Ciberseguridad: los datos tienen la respuesta</h3>
+              <p>How network traffic can reveal cryptojacking, Android malware and botnet behaviour.</p>
+              <div class="links">
+                <a
+                  class="out"
+                  href="https://www.icesi.edu.co/editorial/ciberseguridad-datos/"
+                  aria-label="Publisher — Ciberseguridad: los datos tienen la respuesta"
+                >
+                  Publisher
+                </a>
+                <a class="out" href="https://github.com/i2tResearch/Ciberseguridad_web">Research code</a>
+              </div>
+            </div>
+          </article>
+          <article class="card book">
+            <img
+              src="images/books/ciberseguridad.webp"
+              width="660"
+              height="440"
+              alt="Cover of Ciberseguridad: un enfoque desde la ciencia de datos"
+              loading="lazy">
+            <div class="body">
+              <span class="meta">Editorial Universidad Icesi · 2018</span>
+              <h3 lang="es">Ciberseguridad: un enfoque desde la ciencia de datos</h3>
+              <p>A data science approach to recognising malicious websites and analysing Android malware.</p>
+              <div class="links">
+                <a
+                  class="out"
+                  href="https://www.icesi.edu.co/editorial/ciberseguridad/"
+                  aria-label="Publisher — Ciberseguridad: un enfoque desde la ciencia de datos"
+                >
+                  Publisher
+                </a>
+                <a class="out" href="https://github.com/i2tResearch/Ciberseguridad_web">Research code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <h3 class="sub">Selected academic work</h3>
+        <div class="filters" role="group" aria-label="Filter publications" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All publications</button>
+          <button type="button" data-filter="malware" aria-pressed="false">Malware</button>
+          <button type="button" data-filter="web" aria-pressed="false">Web security</button>
+          <button type="button" data-filter="health" aria-pressed="false">Health</button>
+        </div>
+        <span class="sr" role="status"></span>
+        <div class="events papers">
+          <article data-topic="web">
+            <span class="meta">2017 · CEUR Workshop Proceedings</span>
+            <h4>Machine Learning Classifiers to Detect Malicious Websites</h4>
+            <a class="out" href="https://ceur-ws.org/Vol-1950/paper4.pdf">Paper</a>
+          </article>
+          <article data-topic="web">
+            <span class="meta">2017 · Sistemas &amp; Telemática</span>
+            <h4>Security control for website defacement</h4>
+            <a
+              class="out"
+              href="https://www.icesi.edu.co/revistas/index.php/sistemas_telematica/en/article/view/2442"
+            >
+              Article
+            </a>
+          </article>
+          <article data-topic="malware">
+            <span class="meta">2016 · IEEE COLCOM</span>
+            <h4>Machine learning classifiers for Android malware analysis</h4>
+            <a class="out" href="https://doi.org/10.1109/ColComCon.2016.7516385">DOI</a>
+          </article>
+          <article data-topic="malware">
+            <span class="meta">2016 · Sistemas &amp; Telemática</span>
+            <h4>Framework for malware analysis in Android</h4>
+            <a class="out" href="https://doi.org/10.18046/syt.v14i37.2241">DOI</a>
+          </article>
+          <article data-topic="malware">
+            <span class="meta">2015 · Sistemas &amp; Telemática</span>
+            <h4>SafeCandy: System for security, analysis and validation in Android</h4>
+            <a class="out" href="https://doi.org/10.18046/syt.v13i35.2154">DOI</a>
+          </article>
+          <article data-topic="health">
+            <span class="meta">2012 · Thesis · Universidad Icesi</span>
+            <h4>Mobile support system for evaluation and monitoring of Parkinson patients</h4>
+            <a
+              class="out"
+              href="https://www.icesi.edu.co/i2t/teleco/grupo-biomedica/44-uncategorised/74-pdaily.html"
+            >
+              7Vit project
+            </a>
+          </article>
+        </div>
+      </section>
+      <section id="about" class="section wrap">
+        <div class="heading"><h2>About me</h2></div>
+        <div id="profile">
+          <h3>
+            AI Security Researcher | Senior AI Content Engineer | Cybersecurity Data Scientist | Speaker &amp;
+            Author
+          </h3>
+          <p class="lead">
+            I’m Christian Camilo Urcuqui Lopez. I’ve spent more than 11 years working in AI, cybersecurity
+            and data-driven systems.
+            My research has taken me from studying Android malware to investigating how autonomous agents make decisions.
+            I turn those experiments into open-source labs, university courses and talks for international
+            audiences.
+          </p>
+        </div>
+        <h3 class="sub" id="ops">Professional experience</h3>
+        <div class="timeline">
+          <details>
+            <summary>
+              <span class="meta">2026 – present</span>
+              Senior AI Content Engineer · TryHackMe
+            </summary>
+            <p>
+              I design hands-on AI security training. My earlier work here included content engineering and
+              senior data science responsibilities.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <span class="meta">2015 – present</span>
+              University Lecturer · Universidad Icesi
+            </summary>
+            <p>Teaching AI, cybersecurity and software engineering, and supervising student research.</p>
+          </details>
+        </div>
+        <details>
+          <summary>Earlier experience</summary>
+          <div class="timeline">
+            <details>
+              <summary>
+                <span class="meta">2025 – 2026</span>
+                Security Data Scientist · Alethea
+              </summary>
+              <p>Applied data science to online narratives and influence operations.</p>
+            </details>
+            <details>
+              <summary>
+                <span class="meta">2025 – 2026</span>
+                AI Security / Cybersecurity · Cisco
+              </summary>
+              <p>Cybersecurity education and applied AI security work.</p>
+            </details>
+            <details>
+              <summary>
+                <span class="meta">2021 – 2025</span>
+                Data Scientist · Globant
+              </summary>
+              <p>
+                Recommendation systems, sales models, product insights, AI engines, and generative AI
+                solutions for global clients.
+              </p>
+            </details>
+            <details>
+              <summary>
+                <span class="meta">2020 – 2021</span>
+                Director of IT / Senior Researcher · Quantil
+              </summary>
+              <p>Technology leadership and research execution.</p>
+            </details>
+            <details>
+              <summary>
+                <span class="meta">2020</span>
+                Senior Researcher · Quantil
+              </summary>
+              <p>Applied research, analytics, and technical strategy before moving into IT leadership.</p>
+            </details>
+            <details>
+              <summary>
+                <span class="meta">2019 – 2020</span>
+                Cybersecurity Data Scientist · Lumu Technologies
+              </summary>
+              <p>Threat detection and security analytics.</p>
+            </details>
+            <details>
+              <summary>
+                <span class="meta">2016 – 2019</span>
+                Research and Development Leader · Universidad Icesi
+              </summary>
+              <p>Security, data science, healthcare, and software projects.</p>
+            </details>
+            <details>
+              <summary>
+                <span class="meta">2014 – 2016</span>
+                Assistant Researcher · Universidad Icesi
+              </summary>
+              <p>Android malware analysis, web security, healthcare apps, and applied software research.</p>
+            </details>
+            <details>
+              <summary>
+                <span class="meta">2013 – 2014</span>
+                Systems Engineer Junior · Cafeto Software
+              </summary>
+              <p>Software engineering and delivery in industry projects.</p>
+            </details>
+            <details>
+              <summary>
+                <span class="meta">2012 – 2013</span>
+                Junior Software Developer · Helppeople Software
+              </summary>
+              <p>Service-management software development and enterprise workflows.</p>
+            </details>
+            <details>
+              <summary>
+                <span class="meta">2011 – 2012</span>
+                Academic Monitor · Universidad Icesi
+              </summary>
+              <p>Early academic support in research and video game design.</p>
+            </details>
           </div>
-        </article>
-        <article class="glass-panel">
-          <h3>Awards</h3>
-          <ul class="clean-list">
-            <li>Best Talk - AI Resilience Hub, Ekoparty 2025</li>
-            <li>Speaker and trainer in 40+ workshops and conferences worldwide</li>
-            <li>GitHub achievements: Arctic Code Vault Contributor, Pull Shark, Starstruck, YOLO</li>
-            <li>Six consecutive TryHackMe Advent of Cyber challenges completed, 2020-2025</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section id="ops" class="section-block">
-      <div class="section-heading">
-        <p class="eyebrow">experience</p>
-        <h2>Operational timeline</h2>
-      </div>
-      <div class="timeline" aria-label="Professional experience timeline">
-        <button class="timeline-item is-open" type="button">
-          <span class="time">2026 - present</span>
-          <strong>Senior Data Scientist · TryHackMe</strong>
-          <small>AI security content and solutions, agent pentesting, threat modelling, and practical training for cybersecurity learners.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">2026 - present</span>
-          <strong>Content Engineer · TryHackMe</strong>
-          <small>Hands-on AI security learning material, prompt injection labs, and security education workflows.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">2025 - 2026</span>
-          <strong>Security Data Scientist · Alethea</strong>
-          <small>MCP-driven AI agent systems for detecting and analyzing online narratives, actors, and influence operations at scale.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">2025 - 2026</span>
-          <strong>AI Security / Cybersecurity · Cisco</strong>
-          <small>AI security, cybersecurity content, and applied security collaboration connected to modern enterprise security topics.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">2021 - 2025</span>
-          <strong>Data Scientist · Globant</strong>
-          <small>Recommendation systems, sales models, product insights, AI engines, and generative AI solutions for global clients.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">2015 - present</span>
-          <strong>Teacher · Universidad Icesi</strong>
-          <small>AI, cybersecurity, engineering, and research formation.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">current focus</span>
-          <strong>CyberAI · AI security and adversarial ML</strong>
-          <small>LLM robustness, agentic AI threat modelling, secure AI deployment, and red teaming workflows.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">2020 - 2021</span>
-          <strong>Director of IT / Senior Researcher · Quantil</strong>
-          <small>Technology leadership and research execution.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">2020</span>
-          <strong>Senior Researcher · Quantil</strong>
-          <small>Applied research, analytics, and technical strategy before moving into IT leadership.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">2019 - 2020</span>
-          <strong>Cybersecurity Data Scientist · Lumu Technologies</strong>
-          <small>Threat detection and security analytics.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">2016 - 2019</span>
-          <strong>Research and Development Leader · Universidad Icesi</strong>
-          <small>Security, data science, healthcare, and software projects.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">2014 - 2016</span>
-          <strong>Assistant Researcher · Universidad Icesi</strong>
-          <small>Android malware analysis, web security, healthcare apps, and applied software research.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">2013 - 2014</span>
-          <strong>Systems Engineer Junior · Cafeto Software</strong>
-          <small>Software engineering and delivery in industry projects.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">2012 - 2013</span>
-          <strong>Junior Software Developer · Helppeople Software</strong>
-          <small>Service-management software development and enterprise workflows.</small>
-        </button>
-        <button class="timeline-item" type="button">
-          <span class="time">2011 - 2012</span>
-          <strong>Academic Monitor · Universidad Icesi</strong>
-          <small>Early academic support in research and video game design.</small>
-        </button>
-      </div>
-    </section>
-
-    <section id="research" class="section-block">
-      <div class="section-heading">
-        <p class="eyebrow">research</p>
-        <h2>Selected publications</h2>
-      </div>
-      <div class="filters" aria-label="Publication filters">
-        <button class="filter-button is-active" data-filter="all">All</button>
-        <button class="filter-button" data-filter="malware">Malware</button>
-        <button class="filter-button" data-filter="web">Web security</button>
-        <button class="filter-button" data-filter="health">Health</button>
-      </div>
-      <div class="publication-grid">
-        <article class="publication-card" data-topic="malware">
-          <span>2016 · IEEE COLCOM</span>
-          <h3>Machine learning classifiers for Android malware analysis</h3>
-          <a href="https://doi.org/10.1109/ColComCon.2016.7516385">DOI</a>
-        </article>
-        <article class="publication-card" data-topic="malware">
-          <span>2016 · Sistemas & Telematica</span>
-          <h3>Framework for malware analysis in Android</h3>
-          <a href="https://doi.org/10.18046/syt.v14i37.2241">DOI</a>
-        </article>
-        <article class="publication-card" data-topic="malware">
-          <span>2015 · Sistemas y Telematica</span>
-          <h3>SafeCandy: System for security, analysis and validation in Android</h3>
-          <a href="https://doi.org/10.18046/syt.v13i35.2154">DOI</a>
-        </article>
-        <article class="publication-card" data-topic="web">
-          <span>2017 · Sistemas & Telematica</span>
-          <h3>Security control for website defacement</h3>
-          <a href="http://dx.doi.org/10.18046/syt.v15i41.2442">DOI</a>
-        </article>
-        <article class="publication-card" data-topic="web">
-          <span>2017 · CEUR Workshop Proceedings</span>
-          <h3>Machine Learning Classifiers to Detect Malicious Websites</h3>
-          <a href="http://ceur-ws.org/Vol-1950/paper4.pdf">Paper</a>
-        </article>
-        <article class="publication-card" data-topic="health">
-          <span>2012 · Thesis</span>
-          <h3>Mobile support system for evaluation and monitoring of Parkinson patients</h3>
-          <a href="https://orcid.org/0000-0002-4627-1477">ORCID</a>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects" class="section-block projects-band">
-      <div class="section-heading">
-        <p class="eyebrow">labs</p>
-        <h2>Project portfolio</h2>
-      </div>
-      <div class="project-grid">
-        <article class="project-card">
-          <img src="images/andromal.jpg" alt="Android malware analysis visual" />
-          <div>
-            <span class="project-meta">malware / ml</span>
-            <h3>Android malware analysis</h3>
-            <p>Static and dynamic analysis, permissions, malicious behavior, and ML classifiers.</p>
+        </details>
+        <details>
+          <summary>Community milestones</summary>
+          <p>
+            Six consecutive TryHackMe Advent of Cyber challenges completed from 2020 to 2025. GitHub
+            achievements include Arctic Code Vault Contributor, Pull Shark, Starstruck and YOLO.
+          </p>
+        </details>
+        <details id="recommendations">
+          <summary>Peer recommendations</summary>
+          <div class="grid cards">
+            <figure>
+              <blockquote>
+                “Christian is an outstanding Data Scientist. He combines deep technical expertise with rare
+                soft skills and clearly communicates complex LLM and RAG solutions.”
+              </blockquote>
+              <figcaption>Antonio Lopez Crotte · Lead AI Engineer</figcaption>
+            </figure>
+            <figure>
+              <blockquote>
+                “Working with Christian was such a joy. He was reliable, knowledgeable, positive, and always
+                willing to jump into anything at a moment's notice.”
+              </blockquote>
+              <figcaption>Grace Schillewaert · AI Governance at Cisco</figcaption>
+            </figure>
+            <figure>
+              <blockquote>
+                “He is a responsible, innovative, proactive professional with strong technical capacity in
+                data science and machine learning, and great human warmth.”
+              </blockquote>
+              <figcaption>Karen Espinosa · Data Engineer</figcaption>
+            </figure>
+            <figure>
+              <blockquote>
+                “Christian is passionate about Cybersecurity and Data Science, a scarce profile worldwide. I
+                recommend him for his engagement, experience, and real-sector work.”
+              </blockquote>
+              <figcaption>Gerson David Quintero Rodriguez · exCISO</figcaption>
+            </figure>
+            <figure>
+              <blockquote>
+                “Amazing mentor, researcher, human being, friend, and professional. He is passionate about
+                cybersecurity and AI, always up to date and striving for excellence.”
+              </blockquote>
+              <figcaption>J. Steven Delgado V. · AI / Machine Learning / MLOps</figcaption>
+            </figure>
+            <figure>
+              <blockquote>
+                “He led the cybersecurity research area, advised undergraduate and master's projects, and
+                produced work published in IEEE conferences and indexed journals.”
+              </blockquote>
+              <figcaption>Andres Navarro Cadavid · Research Leader, Universidad Icesi</figcaption>
+            </figure>
           </div>
-        </article>
-        <article class="project-card">
-          <img src="images/websec.jpg" alt="Web security visual" />
-          <div>
-            <span class="project-meta">web security</span>
-            <h3>Web security and defacement control</h3>
-            <p>Anomaly detection and security monitoring for public and private web infrastructure.</p>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="images/7vit.png" alt="7Vit healthcare project visual" />
-          <div>
-            <span class="project-meta">health data</span>
-            <h3>Healthcare data systems</h3>
-            <p>Mobile and data-oriented systems for patient monitoring and applied research.</p>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="images/cyber2.jpg" alt="Cybersecurity project visual" />
-          <div>
-            <span class="project-meta">ai red teaming</span>
-            <h3>GhostfaceFuzzer</h3>
-            <p>Adversarial fuzzing toolkit for LLMs and image classifiers with jailbreak generation, perturbation pipelines, and evaluation metrics.</p>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="images/project-spamshield-ai.png" alt="Phishing detection and RLHF feedback loop visual" />
-          <div>
-            <span class="project-meta">phishing / rlhf</span>
-            <h3>SpamShieldAI</h3>
-            <p>AI-powered phishing detection with a Streamlit interface, feedback loop, and retraining workflow.</p>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="images/project-mcp-agents.png" alt="MCP and LangGraph multi-agent orchestration visual" />
-          <div>
-            <span class="project-meta">mcp / langgraph</span>
-            <h3>MCP Server / Agent Client</h3>
-            <p>Multi-agent orchestration using MCP, LangGraph, secure toolchains, and controlled tool invocation.</p>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="images/android.png" alt="ORION chatbot visual" />
-          <div>
-            <span class="project-meta">training / assistant</span>
-            <h3>ORION Chatbot</h3>
-            <p>Matrix-themed AI assistant for cybersecurity training, threat-analysis workflows, and interactive learning.</p>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="images/project-enterprise-ai.png" alt="Enterprise AI systems visual" />
-          <div>
-            <span class="project-meta">enterprise ai</span>
-            <h3>Industry AI systems</h3>
-            <p>Recommendation systems, product insights, sales analytics, AI engines, and generative AI solutions across enterprise contexts.</p>
-          </div>
-        </article>
-        <article class="project-card">
-          <img src="images/project-open-notebooks.png" alt="Open cybersecurity notebooks and research code visual" />
-          <div>
-            <span class="project-meta">open notebooks</span>
-            <h3>Cybersecurity: Data, Seeds of Chaos</h3>
-            <p>Open-source Python and Jupyter projects including OSINT chatbots, prompt hacking examples, and adversarial ransomware models.</p>
-          </div>
-        </article>
+        </details>
+      </section>
+      <section id="contact" class="section wrap">
+        <div class="heading">
+          <h2>Contact</h2>
+          <a class="out accent" href="mailto:ulcamilo@gmail.com">ulcamilo@gmail.com</a>
+        </div>
+        <div class="grid cards">
+          <a class="contact" href="mailto:ulcamilo@gmail.com?subject=Research%20collaboration">
+            <h3>Research collaboration</h3>
+            <p>
+              Share the question you’re studying, your research setting and where you’d like to collaborate.
+            </p>
+          </a>
+          <a class="contact" href="mailto:ulcamilo@gmail.com?subject=Consulting%20%26%20advisory">
+            <h3>Consulting &amp; advisory</h3>
+            <p>Outline your AI system, the risks you’re concerned about and your decision timeline.</p>
+          </a>
+          <a class="contact" href="mailto:ulcamilo@gmail.com?subject=Speaking%20%26%20corporate%20training">
+            <h3>Speaking &amp; corporate training</h3>
+            <p>Include the event date, location or time zone, audience and preferred format.</p>
+          </a>
+        </div>
+        <div class="links profiles">
+          <a class="out" href="https://github.com/urcuqui">GitHub</a>
+          <a class="out" href="https://www.linkedin.com/in/christianurcuqui/">LinkedIn</a>
+          <a class="out" href="https://scholar.google.com/citations?user=q6dRgYIAAAAJ">Google Scholar</a>
+          <a class="out" href="https://urcuqui.medium.com/">Medium</a>
+          <a class="out" href="https://orcid.org/0000-0002-4627-1477">ORCID</a>
+          <a class="out" href="https://tryhackme.com/p/urcuqui">TryHackMe</a>
+          <a class="out" href="https://www.researchgate.net/profile/Christian_Urcuqui">ResearchGate</a>
+          <a
+            class="out"
+            href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001476735"
+          >
+            CvLAC
+          </a>
+          <a class="out" href="https://x.com/ulcamilo">X</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>Hack the Planet.</span>
+        <a href="#top">Back to top ↑</a>
       </div>
-    </section>
-
-    <section id="recommendations" class="section-block">
-      <div class="section-heading">
-        <p class="eyebrow">community</p>
-        <h2>Recommendations</h2>
-      </div>
-      <div class="recommendation-grid">
-        <article class="recommendation-card">
-          <p>"Christian is an outstanding Data Scientist. He combines deep technical expertise with rare soft skills and clearly communicates complex LLM and RAG solutions."</p>
-          <span>Antonio Lopez Crotte · Lead AI Engineer</span>
-        </article>
-        <article class="recommendation-card">
-          <p>"Working with Christian was such a joy. He was reliable, knowledgeable, positive, and always willing to jump into anything at a moment's notice."</p>
-          <span>Grace Schillewaert · AI Governance at Cisco</span>
-        </article>
-        <article class="recommendation-card">
-          <p>"He is a responsible, innovative, proactive professional with strong technical capacity in data science and machine learning, and great human warmth."</p>
-          <span>Karen Espinosa · Data Engineer</span>
-        </article>
-        <article class="recommendation-card">
-          <p>"Christian is passionate about Cybersecurity and Data Science, a scarce profile worldwide. I recommend him for his engagement, experience, and real-sector work."</p>
-          <span>Gerson David Quintero Rodriguez · exCISO</span>
-        </article>
-        <article class="recommendation-card">
-          <p>"Amazing mentor, researcher, human being, friend, and professional. He is passionate about cybersecurity and AI, always up to date and striving for excellence."</p>
-          <span>J. Steven Delgado V. · AI / Machine Learning / MLOps</span>
-        </article>
-        <article class="recommendation-card">
-          <p>"He led the cybersecurity research area, advised undergraduate and master's projects, and produced work published in IEEE conferences and indexed journals."</p>
-          <span>Andres Navarro Cadavid · Research Leader, Universidad Icesi</span>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="section-block">
-      <div class="section-heading">
-        <p class="eyebrow">connect</p>
-        <h2>Public profiles</h2>
-      </div>
-      <div class="link-grid">
-        <a href="https://github.com/urcuqui">GitHub</a>
-        <a href="https://co.linkedin.com/in/christianurcuqui">LinkedIn</a>
-        <a href="https://scholar.google.com/scholar?q=Christian+Camilo+Urcuqui+Lopez">Google Scholar</a>
-        <a href="https://www.researchgate.net/profile/Christian_Urcuqui">ResearchGate</a>
-        <a href="https://orcid.org/0000-0002-4627-1477">ORCID</a>
-        <a href="http://scienti1.colciencias.gov.co:8081/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001476735">CvLAC</a>
-      </div>
-    </section>
-  </main>
-
-  <script src="js/nav.js"></script>
-</body>
+    </footer>
+  </body>
 </html>

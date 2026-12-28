@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" fill="none">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#bc9aff" opacity=".16"/></pattern><radialGradient id="light"><stop stop-color="#bc9aff" stop-opacity=".17"/><stop offset="1" stop-color="#bc9aff" stop-opacity="0"/></radialGradient></defs>
+<rect width="400" height="180" fill="#081018"/><rect width="400" height="180" fill="url(#grid)"/><rect width="400" height="180" fill="url(#light)"/>
+<g transform="translate(200 90)" stroke="#bc9aff" color="#bc9aff" stroke-width="1.3" stroke-linejoin="round">
+<g opacity=".42">
+<circle cx="0" cy="0" r="78" stroke-dasharray="1 6"/><circle cx="0" cy="0" r="101" /><path d="M-190 0h80m220 0h80M-140 -5v10m280 -10v10M-155 55h40M115 -55h40" />
+<circle cx="-140" cy="0" r="5.4" fill="currentColor" opacity=".13" stroke="none"/><circle cx="-140" cy="0" r="2" fill="currentColor" stroke="none"/><circle cx="140" cy="0" r="5.4" fill="currentColor" opacity=".13" stroke="none"/><circle cx="140" cy="0" r="2" fill="currentColor" stroke="none"/></g>
+<ellipse rx="70" ry="23" transform="rotate(0)"/><ellipse rx="70" ry="23" transform="rotate(60)"/><ellipse rx="70" ry="23" transform="rotate(120)"/><circle cx="0" cy="0" r="18.9" fill="currentColor" opacity=".13" stroke="none"/><circle cx="0" cy="0" r="7" fill="currentColor" stroke="none"/><circle cx="-70" cy="0" r="8.1" fill="currentColor" opacity=".13" stroke="none"/><circle cx="-70" cy="0" r="3" fill="currentColor" stroke="none"/><circle cx="35" cy="60" r="8.1" fill="currentColor" opacity=".13" stroke="none"/><circle cx="35" cy="60" r="3" fill="currentColor" stroke="none"/><circle cx="35" cy="-60" r="8.1" fill="currentColor" opacity=".13" stroke="none"/><circle cx="35" cy="-60" r="3" fill="currentColor" stroke="none"/></g>
+</svg>
