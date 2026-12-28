@@ -1,126 +1,98 @@
-const commands = {
-  whoami: [
-    "$ whoami",
-    "Christian Camilo Urcuqui Lopez",
-    "CyberAI researcher, AI security practitioner, speaker, author.",
-    "ORCID: 0000-0002-4627-1477"
-  ],
-  stack: [
-    "$ cat focus.stack",
-    "ai_security=enabled",
-    "adversarial_ml=enabled",
-    "llm_threat_modelling=enabled",
-    "agentic_ai_security=enabled",
-    "multi_agent_mcp=enabled",
-    "responsible_ai=enabled",
-    "threat_detection=enabled"
-  ],
-  impact: [
-    "$ ./impact --summary",
-    "Senior Data Scientist / Content Engineer at TryHackMe",
-    "AI security work across Alethea, Cisco, Globant, Lumu, Quantil, and Icesi",
-    "DEF CON, Ekoparty, DragonJARCON, BSides, PyCon, InfoSec Jupyterthon speaker",
-    "Best Talk - AI Resilience Hub, Ekoparty 2025",
-    "Books: 3 cybersecurity titles with Editorial ICESI",
-    "Projects: GhostfaceFuzzer, SpamShieldAI, MCP agents, ORION, Ciberseguridad notebooks"
-  ]
-};
+const menu = document.querySelector("#menu");
+const nav = document.querySelector("#nav");
+const mobile = matchMedia("(max-width: 960px)");
 
-const terminalOutput = document.querySelector("#terminal-output");
-const commandButtons = document.querySelectorAll(".command-button");
-const filterButtons = document.querySelectorAll(".filter-button");
-const publications = document.querySelectorAll(".publication-card");
-const timelineItems = document.querySelectorAll(".timeline-item");
-let typingTimer = 0;
-
-function typeCommand(command) {
-  const lines = commands[command] || commands.whoami;
-  window.clearTimeout(typingTimer);
-  terminalOutput.textContent = "";
-  let lineIndex = 0;
-  let charIndex = 0;
-
-  function tick() {
-    if (lineIndex >= lines.length) return;
-
-    terminalOutput.textContent += lines[lineIndex][charIndex] || "";
-    charIndex += 1;
-
-    if (charIndex > lines[lineIndex].length) {
-      terminalOutput.textContent += "\n";
-      lineIndex += 1;
-      charIndex = 0;
-    }
-
-    typingTimer = window.setTimeout(tick, 18);
-  }
-
-  tick();
+function toggleMenu(open) {
+  menu.setAttribute("aria-expanded", String(open));
+  nav.hidden = mobile.matches && !open;
 }
 
-commandButtons.forEach((button) => {
-  button.addEventListener("click", () => {
-    commandButtons.forEach((item) => item.classList.remove("is-active"));
-    button.classList.add("is-active");
-    typeCommand(button.dataset.command);
-  });
+function adaptMenu() {
+  menu.hidden = !mobile.matches;
+  toggleMenu(false);
+}
+
+adaptMenu();
+mobile.addEventListener("change", adaptMenu);
+menu.addEventListener("click", () => toggleMenu(nav.hidden));
+nav.addEventListener("click", () => toggleMenu(false));
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && mobile.matches && !nav.hidden) {
+    toggleMenu(false);
+    menu.focus();
+  }
+});
+function closeOutside(event) {
+  if (!event.target.closest("header")) toggleMenu(false);
+}
+document.addEventListener("click", closeOutside);
+document.addEventListener("focusin", closeOutside);
+
+// Keep the same native button behaviour for commands and both filter groups.
+function activateGroup(group, update) {
+  const buttons = [...group.querySelectorAll("button")];
+  function select(button) {
+    for (const item of buttons) item.setAttribute("aria-pressed", String(item === button));
+    update(button);
+  }
+  for (const button of buttons) button.addEventListener("click", () => select(button));
+  group.hidden = false;
+  return () => select(buttons[0]);
+}
+
+activateGroup(document.querySelector(".commands"), (button) => {
+  for (const line of document.querySelectorAll("#terminal-output p")) {
+    line.hidden = line.id !== button.getAttribute("aria-controls");
+  }
 });
 
-filterButtons.forEach((button) => {
-  button.addEventListener("click", () => {
+const resets = new Map();
+for (const group of document.querySelectorAll(".filters")) {
+  const section = group.closest("section");
+  const entries = [...section.querySelectorAll("[data-topic]")];
+  const reset = activateGroup(group, (button) => {
     const filter = button.dataset.filter;
-    filterButtons.forEach((item) => item.classList.remove("is-active"));
-    button.classList.add("is-active");
-
-    publications.forEach((card) => {
-      card.hidden = filter !== "all" && card.dataset.topic !== filter;
-    });
+    let count = 0;
+    for (const entry of entries) {
+      entry.hidden = filter !== "all" && !entry.dataset.topic.split(" ").includes(filter);
+      if (!entry.hidden) count++;
+    }
+    const label = count === 1 ? section.id.slice(0, -1) : section.id;
+    section.querySelector('[role="status"]').textContent = count + " " + label + " shown";
   });
-});
-
-timelineItems.forEach((item) => {
-  item.addEventListener("click", () => {
-    timelineItems.forEach((entry) => entry.classList.remove("is-open"));
-    item.classList.add("is-open");
-  });
-});
-
-function startMatrix() {
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-  const canvas = document.querySelector("#matrix");
-  const context = canvas.getContext("2d");
-  const glyphs = "01{}[]<>/\\#$%&@ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-  let columns = [];
-
-  function resize() {
-    const ratio = window.devicePixelRatio || 1;
-    canvas.width = Math.floor(window.innerWidth * ratio);
-    canvas.height = Math.floor(window.innerHeight * ratio);
-    context.setTransform(ratio, 0, 0, ratio, 0, 0);
-    columns = Array.from({ length: Math.ceil(window.innerWidth / 18) }, () => 0);
-  }
-
-  function draw() {
-    context.fillStyle = "rgba(5, 8, 7, 0.12)";
-    context.fillRect(0, 0, window.innerWidth, window.innerHeight);
-    context.fillStyle = "#3dff91";
-    context.font = "14px monospace";
-
-    columns.forEach((y, index) => {
-      const text = glyphs[Math.floor(Math.random() * glyphs.length)];
-      const x = index * 18;
-      context.fillText(text, x, y);
-      columns[index] = y > window.innerHeight + Math.random() * 10000 ? 0 : y + 18;
-    });
-
-    window.requestAnimationFrame(draw);
-  }
-
-  window.addEventListener("resize", resize);
-  resize();
-  draw();
+  resets.set(section, reset);
 }
 
-typeCommand("whoami");
-startMatrix();
+// A research card can point into a filtered project grid.
+function revealTarget() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target?.matches("details")) target.open = true;
+  if (target?.hidden && target.hasAttribute("data-topic")) {
+    resets.get(target.closest("section"))();
+    target.scrollIntoView();
+  }
+}
+revealTarget();
+window.addEventListener("hashchange", revealTarget);
+document.addEventListener("click", (event) => {
+  const anchor = event.target.closest("a");
+  if (anchor?.hash && anchor.hash === location.hash) revealTarget();
+});
+
+const links = [...nav.querySelectorAll("a")];
+const sections = [...document.querySelectorAll("main > section")];
+function highlight() {
+  const atEnd = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+  let index = atEnd ? sections.length - 1 : 0;
+  if (!atEnd) {
+    sections.forEach((section, i) => {
+      if (section.getBoundingClientRect().top <= 120) index = i;
+    });
+  }
+  if (links[index].hasAttribute("aria-current")) return;
+  links.forEach((link) => link.removeAttribute("aria-current"));
+  links[index].setAttribute("aria-current", "location");
+}
+highlight();
+window.addEventListener("scroll", highlight, { passive: true });
+window.addEventListener("resize", highlight);
