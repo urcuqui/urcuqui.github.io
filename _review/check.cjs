@@ -51,7 +51,28 @@ async function testPage(browser, width, height) {
       () =>
         JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent)["@graph"].length,
     ),
-    15,
+    23,
+  );
+  const papers = await page.evaluate(() => {
+    const graph = JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent)[
+      "@graph"
+    ];
+    const records = graph.filter((item) => item["@type"] === "ScholarlyArticle");
+    const rows = [...document.querySelectorAll(".papers article")];
+    return {
+      titles: records.map((item) => item.name),
+      visibleTitles: rows
+        .slice(0, -1)
+        .map((row) => row.querySelector("h4").textContent.trim().replace(/\s+/g, " ")),
+      urls: rows.map((row) => row.querySelector("a").href),
+      years: rows.map((row) => Number(row.querySelector(".meta").textContent.slice(0, 4))),
+    };
+  });
+  assert.deepEqual(papers.titles, papers.visibleTitles);
+  assert.equal(new Set(papers.urls).size, 14);
+  assert.deepEqual(
+    papers.years,
+    [...papers.years].sort((a, b) => b - a),
   );
   const broken = await page.evaluate(() =>
     [...document.links]
@@ -93,7 +114,7 @@ async function testPage(browser, width, height) {
   if (width === 1440) await capture("projects");
   for (const [id, expected] of [
     ["projects", [9, 5, 4, 4, 1]],
-    ["publications", [6, 3, 2, 1]],
+    ["publications", [14, 4, 4, 2, 4]],
   ]) {
     const buttons = $("#" + id + " .filters button");
     for (const [i, n] of expected.entries()) {
@@ -107,10 +128,13 @@ async function testPage(browser, width, height) {
   await $("#phantom").waitFor();
   assert.equal(await $("#projects [data-topic]:visible").count(), 9);
   await $("#publications .filters button").first().click();
+  await $('a[href="#academic-work"]').click();
+  await page.waitForURL(base + "#academic-work");
+  await capture("academic");
   if (width === 1440) {
     await $('#nav a[href="#talks"]').click();
     await page.waitForURL(base + "#talks");
-    await $('#defcon img').evaluate(image => image.decode());
+    await $("#defcon img").evaluate((image) => image.decode());
     await capture("talks");
   }
   for (const id of ["stack", "impact", "whoami"]) {
@@ -137,7 +161,7 @@ async function testPage(browser, width, height) {
   await checkWidth(fallback);
   assert.equal(await fallback.locator("nav a:visible").count(), 8);
   assert.equal(await fallback.locator("button:visible").count(), 0);
-  assert.equal(await fallback.locator("[data-topic]:visible").count(), 15);
+  assert.equal(await fallback.locator("[data-topic]:visible").count(), 23);
   await fallback.locator(".archive summary").click();
   assert.equal(await fallback.locator(".archive article:visible").count(), 9);
   await fallback.locator(".offerings summary").first().click();
